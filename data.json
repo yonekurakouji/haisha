@@ -450,11 +450,11 @@
             "isLeader": false
           },
           {
-            "name": "関",
+            "name": "中川",
             "role": "作業員",
             "vehicle": "Wキャブ",
             "isDriver": true,
-            "memo": "舗装、路盤道具、",
+            "memo": "舗装、路盤道具、写真管理",
             "absent": ""
           },
           {
@@ -1382,20 +1382,11 @@
           {
             "name": "駒田",
             "role": "作業員",
-            "vehicle": "ハイエース",
+            "vehicle": "4tダンプ",
             "isDriver": true,
             "memo": "",
             "absent": "",
             "isLeader": true
-          },
-          {
-            "name": "中川",
-            "role": "作業員",
-            "vehicle": "2tダンプ",
-            "isDriver": true,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
           },
           {
             "name": "佐藤",
@@ -1409,11 +1400,19 @@
           {
             "name": "アマダ",
             "role": "作業員",
-            "vehicle": "ハイエース",
+            "vehicle": "4tダンプ",
             "isDriver": false,
             "memo": "",
             "absent": "",
             "isLeader": false
+          },
+          {
+            "name": "阿部",
+            "role": "",
+            "vehicle": "2tダンプ",
+            "isDriver": true,
+            "memo": "",
+            "absent": ""
           }
         ]
       },
@@ -1677,7 +1676,7 @@
             "乳剤一式"
           ],
           "gatherTime": "7:15",
-          "dayNote": "終了後阿見へ"
+          "dayNote": "終了後阿見へ   定規引き上げ、掃き掃除"
         }
       },
       "shift": "昼",
@@ -23076,6 +23075,6 @@
   "fiveBase": "2026-12-01",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/1 9:21:25",
-  "_savedAt": "2026/12/1 9:21:25"
+  "lastSaved": "2026/12/1 18:04:52",
+  "_savedAt": "2026/12/1 18:04:52"
 }

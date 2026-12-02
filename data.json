@@ -86,7 +86,7 @@
             "isLeader": false
           },
           {
-            "name": "アリヤ",
+            "name": "大竹",
             "role": "ﾌﾟﾚｰﾄ",
             "vehicle": "4tダンプ",
             "isDriver": false,
@@ -274,8 +274,8 @@
             "isLeader": true
           },
           {
-            "name": "近藤",
-            "role": "運搬員",
+            "name": "米倉",
+            "role": "作業員",
             "vehicle": "4tダンプ",
             "isDriver": true,
             "memo": "",
@@ -293,7 +293,7 @@
           },
           {
             "name": "関",
-            "role": "運搬員",
+            "role": "作業員",
             "vehicle": "2tダンプ",
             "isDriver": true,
             "memo": "水タンク",
@@ -433,15 +433,6 @@
             "isLeader": true
           },
           {
-            "name": "中川",
-            "role": "運搬員",
-            "vehicle": "4tダンプ",
-            "isDriver": true,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
             "name": "アグン",
             "role": "作業員",
             "vehicle": "3ｔダンプユナ",
@@ -449,6 +440,14 @@
             "memo": "",
             "absent": "",
             "isLeader": false
+          },
+          {
+            "name": "近藤",
+            "role": "作業員",
+            "vehicle": "4tダンプ",
+            "isDriver": true,
+            "memo": "",
+            "absent": ""
           }
         ]
       },
@@ -780,7 +779,7 @@
         "2026-12-04": [
           {
             "name": "小松﨑",
-            "role": "AFOP",
+            "role": "ﾚｰｷﾏﾝ",
             "vehicle": "3tスライド",
             "isDriver": true,
             "memo": "",
@@ -23469,6 +23468,6 @@
   "fiveBase": "2026-12-02",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/2 18:06:42",
-  "_savedAt": "2026/12/2 18:06:42"
+  "lastSaved": "2026/12/2 18:23:39",
+  "_savedAt": "2026/12/2 18:23:39"
 }

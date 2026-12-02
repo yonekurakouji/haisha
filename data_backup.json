@@ -1,6 +1,48 @@
 {
   "sites": [
     {
+      "id": "2",
+      "days": [
+        "2026-12-03"
+      ],
+      "assigns": {
+        "2026-12-03": [
+          {
+            "name": "近藤",
+            "role": "",
+            "vehicle": "R2",
+            "isDriver": true,
+            "memo": "245",
+            "absent": "",
+            "isLeader": true
+          }
+        ]
+      },
+      "dayData": {
+        "2026-12-03": {
+          "works": [
+            "回送"
+          ]
+        }
+      },
+      "shift": "夜",
+      "place": "世田谷",
+      "prime": "コスモ工業",
+      "contact": "",
+      "contactManual": "",
+      "contactTel": "",
+      "ourContact": "",
+      "leader": "",
+      "works": [],
+      "machines": [],
+      "gatherTime": "",
+      "gatherType": "集合",
+      "note": "",
+      "okiba": "",
+      "kaisou": "",
+      "enShoo": true
+    },
+    {
       "id": "1",
       "days": [
         "2026-12-03"
@@ -937,88 +979,6 @@
       "okiba": "",
       "kaisou": "×",
       "enShoo": false
-    },
-    {
-      "id": "2",
-      "days": [
-        "2026-11-26",
-        "2026-12-03",
-        "2026-12-04"
-      ],
-      "assigns": {
-        "2026-11-26": [
-          {
-            "name": "小松﨑",
-            "role": "",
-            "vehicle": "S3",
-            "isDriver": true,
-            "memo": "560",
-            "absent": "",
-            "isLeader": true
-          }
-        ],
-        "2026-12-03": [
-          {
-            "name": "近藤",
-            "role": "",
-            "vehicle": "S8",
-            "isDriver": true,
-            "memo": "560",
-            "absent": "",
-            "isLeader": true
-          }
-        ],
-        "2026-12-04": [
-          {
-            "name": "近藤",
-            "role": "",
-            "vehicle": "S8",
-            "isDriver": true,
-            "memo": "560",
-            "absent": "",
-            "isLeader": true
-          }
-        ]
-      },
-      "dayData": {
-        "2026-11-26": {
-          "works": [
-            "回送"
-          ],
-          "gatherType": "着",
-          "gatherTime": "23:00"
-        },
-        "2026-12-03": {
-          "dayNote": "搬入搬出",
-          "gatherType": "着",
-          "works": [
-            "回送"
-          ]
-        },
-        "2026-12-04": {
-          "gatherType": "着",
-          "works": [
-            "回送"
-          ],
-          "dayNote": "搬入搬出"
-        }
-      },
-      "shift": "夜",
-      "place": "葛飾区四つ木",
-      "prime": "コスモ2",
-      "contact": "",
-      "contactManual": "",
-      "contactTel": "",
-      "ourContact": "渋川",
-      "leader": "",
-      "works": [],
-      "machines": [],
-      "gatherTime": "",
-      "gatherType": "集合",
-      "note": "",
-      "okiba": "",
-      "kaisou": "",
-      "enShoo": true
     },
     {
       "id": "1",
@@ -23493,6 +23453,6 @@
   "fiveBase": "2026-12-02",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/2 17:56:35",
-  "_savedAt": "2026/12/2 17:56:35"
+  "lastSaved": "2026/12/2 18:02:05",
+  "_savedAt": "2026/12/2 18:02:05"
 }

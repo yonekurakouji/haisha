@@ -817,6 +817,22 @@
             "isDriver": false,
             "memo": "",
             "absent": ""
+          },
+          {
+            "name": "渋川",
+            "role": "作業員",
+            "vehicle": "R1",
+            "isDriver": true,
+            "memo": "845",
+            "absent": ""
+          },
+          {
+            "name": "樋口",
+            "role": "AFOP",
+            "vehicle": "3tスライド",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
           }
         ]
       },
@@ -959,7 +975,7 @@
             "乳剤一式",
             "カラーコーン"
           ],
-          "gatherTime": "7:00",
+          "gatherTime": "6:30",
           "dayNote": "120m2の2層　15ｃｍ捲り10ｃｍ舗装　　アルミブリッジ"
         }
       },
@@ -4077,7 +4093,7 @@
           {
             "name": "阿部",
             "role": "ﾛｰﾗｰﾏﾝ",
-            "vehicle": "R1",
+            "vehicle": "R8",
             "isDriver": true,
             "memo": "",
             "absent": "",
@@ -4088,7 +4104,7 @@
             "role": "重機OP",
             "vehicle": "S8",
             "isDriver": true,
-            "memo": "45搬入後9ｔタイヤユナイト引き取り",
+            "memo": "345搬入後9ｔタイヤユナイト引き取り",
             "absent": "",
             "isLeader": true
           },
@@ -4406,17 +4422,17 @@
             {
               "name": "ﾕﾝﾎﾞ0.1",
               "qty": 1,
-              "carrier": "R1"
+              "carrier": "R8"
             },
             {
               "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
               "qty": 1,
-              "carrier": "R1"
+              "carrier": "R8"
             },
             {
               "name": "ｻｲﾄﾞﾛｰﾗｰ",
               "qty": 1,
-              "carrier": "R1"
+              "carrier": "R8"
             },
             {
               "name": "AF45",
@@ -23453,6 +23469,6 @@
   "fiveBase": "2026-12-02",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/2 18:02:05",
-  "_savedAt": "2026/12/2 18:02:05"
+  "lastSaved": "2026/12/2 18:06:42",
+  "_savedAt": "2026/12/2 18:06:42"
 }

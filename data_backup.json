@@ -971,9 +971,9 @@
           },
           {
             "name": "渋川",
-            "role": "作業員",
-            "vehicle": "3tスライド",
-            "isDriver": true,
+            "role": "ｽｺｯﾌﾟﾏﾝ",
+            "vehicle": "社用車",
+            "isDriver": false,
             "memo": "",
             "absent": "",
             "isLeader": false
@@ -986,6 +986,14 @@
             "memo": "845",
             "absent": "",
             "isLeader": false
+          },
+          {
+            "name": "ティ",
+            "role": "ｽｺｯﾌﾟﾏﾝ",
+            "vehicle": "社用車",
+            "isDriver": true,
+            "memo": "部長と乗り合い",
+            "absent": ""
           }
         ]
       },
@@ -23962,6 +23970,6 @@
   "fiveBase": "2026-12-04",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/4 6:46:38",
-  "_savedAt": "2026/12/4 6:46:38"
+  "lastSaved": "2026/12/4 6:48:09",
+  "_savedAt": "2026/12/4 6:48:09"
 }

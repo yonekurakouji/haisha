@@ -3,6 +3,54 @@
     {
       "id": "2",
       "days": [
+        "2026-12-17"
+      ],
+      "assigns": {},
+      "dayData": {},
+      "shift": "昼",
+      "place": "扇",
+      "prime": "匠翔工業",
+      "contact": "",
+      "contactManual": "",
+      "contactTel": "",
+      "ourContact": "",
+      "leader": "",
+      "works": [],
+      "machines": [],
+      "gatherTime": "",
+      "gatherType": "集合",
+      "note": "",
+      "okiba": "",
+      "kaisou": "",
+      "enShoo": false
+    },
+    {
+      "id": "1",
+      "days": [
+        "2026-12-15"
+      ],
+      "assigns": {},
+      "dayData": {},
+      "shift": "昼",
+      "place": "",
+      "prime": "",
+      "contact": "",
+      "contactManual": "",
+      "contactTel": "",
+      "ourContact": "",
+      "leader": "",
+      "works": [],
+      "machines": [],
+      "gatherTime": "",
+      "gatherType": "集合",
+      "note": "",
+      "okiba": "",
+      "kaisou": "",
+      "enShoo": false
+    },
+    {
+      "id": "2",
+      "days": [
         "2026-12-03"
       ],
       "assigns": {
@@ -187,7 +235,8 @@
     {
       "id": "6",
       "days": [
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-14"
       ],
       "assigns": {},
       "dayData": {},
@@ -213,7 +262,9 @@
       "days": [
         "2026-12-11",
         "2026-12-14",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17"
       ],
       "assigns": {
         "2026-12-11": [
@@ -24165,9 +24216,9 @@
   "actuals": {},
   "excl": [],
   "weekBase": "2026-11-09",
-  "fiveBase": "2026-12-07",
+  "fiveBase": "2026-12-04",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/4 19:56:57",
-  "_savedAt": "2026/12/4 19:56:57"
+  "lastSaved": "2026/12/4 20:07:35",
+  "_savedAt": "2026/12/4 20:07:35"
 }

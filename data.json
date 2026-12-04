@@ -612,6 +612,14 @@
             "memo": "0.1BH２台",
             "absent": "",
             "isLeader": false
+          },
+          {
+            "name": "菅沼",
+            "role": "",
+            "vehicle": "4tダンプ",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
           }
         ]
       },
@@ -4517,13 +4525,21 @@
             "isLeader": true
           },
           {
-            "name": "菅沼",
+            "name": "アリヤ",
             "role": "作業員",
-            "vehicle": "",
+            "vehicle": "3tスライド",
             "isDriver": false,
             "memo": "",
             "absent": "",
             "isLeader": false
+          },
+          {
+            "name": "アマダ",
+            "role": "",
+            "vehicle": "3tスライド",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
           }
         ]
       },
@@ -24021,6 +24037,6 @@
   "fiveBase": "2026-12-04",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/4 19:09:54",
-  "_savedAt": "2026/12/4 19:09:54"
+  "lastSaved": "2026/12/4 19:39:40",
+  "_savedAt": "2026/12/4 19:39:40"
 }

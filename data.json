@@ -400,7 +400,7 @@
           {
             "name": "小松﨑",
             "role": "重機OP",
-            "vehicle": "3tスライド",
+            "vehicle": "4tダンプ",
             "isDriver": true,
             "memo": "",
             "absent": "",
@@ -409,29 +409,37 @@
           {
             "name": "米倉",
             "role": "作業員",
-            "vehicle": "4tダンプ",
+            "vehicle": "各自(自分の車)",
             "isDriver": true,
             "memo": "",
             "absent": "",
             "isLeader": false
           },
           {
-            "name": "アリヤ",
+            "name": "近藤",
             "role": "作業員",
-            "vehicle": "3tスライド",
+            "vehicle": "3ｔダンプユナ",
+            "isDriver": true,
+            "memo": "砂、セメント3袋、吊り具（西尾）、大バール、サンダー、電動ピック、杭、大貫、レベル、水平器、",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "大竹",
+            "role": "作業員",
+            "vehicle": "3ｔダンプユナ",
             "isDriver": false,
             "memo": "",
             "absent": "",
             "isLeader": false
           },
           {
-            "name": "関",
-            "role": "作業員",
-            "vehicle": "2tダンプ",
+            "name": "横田",
+            "role": "",
+            "vehicle": "R9",
             "isDriver": true,
-            "memo": "水タンク",
-            "absent": "",
-            "isLeader": false
+            "memo": "0.1BH２台",
+            "absent": ""
           }
         ],
         "2026-12-07": [
@@ -474,35 +482,35 @@
             {
               "name": "ﾌﾟﾚｰﾄ",
               "qty": 1,
-              "carrier": "2tダンプ"
+              "carrier": "3ｔダンプユナ"
             },
             {
               "name": "ﾕﾝﾎﾞ0.1",
               "qty": 1,
-              "carrier": "3tスライド"
+              "carrier": "R9"
             },
             {
               "name": "ﾗﾝﾏ",
               "qty": 1,
-              "carrier": "2tダンプ"
+              "carrier": "3ｔダンプユナ"
             },
             {
               "name": "発電機",
               "qty": 1,
-              "carrier": "2tダンプ"
+              "carrier": "3ｔダンプユナ"
             },
             {
               "name": "パートナー",
               "qty": 1,
-              "carrier": "2tダンプ"
+              "carrier": "3ｔダンプユナ"
             },
             {
               "name": "電動ハンマー",
               "qty": 1,
-              "carrier": "2tダンプ"
+              "carrier": "3ｔダンプユナ"
             }
           ],
-          "dayNote": "砂0.5ｍ3、セメント６袋、吊り具（西尾）、大バール、サンダー、電動ピック、杭、大貫、レベル、水平器、",
+          "dayNote": "砂、セメント3袋、吊り具（西尾）、大バール、サンダー、電動ピック、杭、大貫、レベル、水平器、水ポリ3本、パートナー集塵袋、",
           "supplies": [
             "根庫",
             "清掃用具一式",
@@ -561,39 +569,49 @@
       "assigns": {
         "2026-12-05": [
           {
-            "name": "阿部",
-            "role": "運搬員",
-            "vehicle": "Wキャブ",
-            "isDriver": true,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
             "name": "駒田",
-            "role": "重機OP",
-            "vehicle": "3ｔダンプユナ",
+            "role": "運搬員",
+            "vehicle": "4tダンプ",
             "isDriver": true,
-            "memo": "",
+            "memo": "自社ダンプ",
             "absent": "",
             "isLeader": true
           },
           {
+            "name": "関",
+            "role": "重機OP",
+            "vehicle": "2tダンプ",
+            "isDriver": true,
+            "memo": "砂、セメント3袋、吊り具（西尾）、大バール、サンダー、電動ピック、杭、大貫、レベル、水平器",
+            "absent": "",
+            "isLeader": false
+          },
+          {
             "name": "アグン",
             "role": "作業員",
-            "vehicle": "3ｔダンプユナ",
+            "vehicle": "2tダンプ",
             "isDriver": false,
             "memo": "",
             "absent": "",
             "isLeader": false
           },
           {
-            "name": "近藤",
+            "name": "佐藤",
             "role": "作業員",
             "vehicle": "4tダンプ",
-            "isDriver": true,
+            "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "横田",
+            "role": "",
+            "vehicle": "R9",
+            "isDriver": true,
+            "memo": "0.1BH２台",
+            "absent": "",
+            "isLeader": false
           }
         ]
       },
@@ -608,37 +626,37 @@
             {
               "name": "ﾕﾝﾎﾞ0.1",
               "qty": 1,
-              "carrier": "3ｔダンプユナ"
+              "carrier": "R9"
             },
             {
               "name": "ﾌﾟﾚｰﾄ",
               "qty": 1,
-              "carrier": "Wキャブ"
+              "carrier": "2tダンプ"
             },
             {
               "name": "ﾗﾝﾏ",
               "qty": 1,
-              "carrier": "Wキャブ"
+              "carrier": "2tダンプ"
             },
             {
               "name": "電動ハンマー",
               "qty": 1,
-              "carrier": "Wキャブ"
+              "carrier": "2tダンプ"
             },
             {
               "name": "パートナー",
               "qty": 1,
-              "carrier": "Wキャブ"
+              "carrier": "2tダンプ"
             },
             {
               "name": "発電機",
               "qty": 1,
-              "carrier": "Wキャブ"
+              "carrier": "2tダンプ"
             },
             {
               "name": "ｽﾌﾟﾚｲﾔｰ",
               "qty": 1,
-              "carrier": "Wキャブ"
+              "carrier": "2tダンプ"
             }
           ],
           "supplies": [
@@ -650,7 +668,7 @@
             "砂",
             "乳剤一式"
           ],
-          "dayNote": "砂0.5ｍ3、セメント６袋、吊り具（西尾）、大バール、サンダー、電動ピック、杭、大貫、レベル、水平器、",
+          "dayNote": "砂、セメント3袋、吊り具（西尾）、大バール、サンダー、電動ピック、杭、大貫、レベル、水平器、水ポリ３本",
           "gatherTime": "6:30"
         }
       },
@@ -3829,6 +3847,7 @@
         "2026-11-17",
         "2026-12-03",
         "2026-12-04",
+        "2026-12-05",
         "2026-12-10",
         "2026-12-11",
         "2026-12-12"
@@ -4486,6 +4505,26 @@
             "memo": "",
             "absent": ""
           }
+        ],
+        "2026-12-05": [
+          {
+            "name": "阿部",
+            "role": "作業員",
+            "vehicle": "3tスライド",
+            "isDriver": true,
+            "memo": "",
+            "absent": "",
+            "isLeader": true
+          },
+          {
+            "name": "菅沼",
+            "role": "作業員",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          }
         ]
       },
       "dayData": {
@@ -4785,6 +4824,18 @@
             "切削",
             "舗装工"
           ]
+        },
+        "2026-12-05": {
+          "works": [
+            "雑工"
+          ],
+          "supplies": [
+            "台車",
+            "清掃用具一式",
+            "ハンドスイーパー"
+          ],
+          "dayNote": "コテ、バーナー、ガス、ほうき、スコップ、根庫",
+          "gatherTime": "9:00"
         }
       },
       "shift": "昼",
@@ -23970,6 +24021,6 @@
   "fiveBase": "2026-12-04",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/4 9:36:35",
-  "_savedAt": "2026/12/4 9:36:35"
+  "lastSaved": "2026/12/4 19:02:06",
+  "_savedAt": "2026/12/4 19:02:06"
 }

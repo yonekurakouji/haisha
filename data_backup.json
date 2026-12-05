@@ -628,7 +628,7 @@
           {
             "name": "小松﨑",
             "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "3ｔダンプユナ",
+            "vehicle": "3tスライド",
             "isDriver": true,
             "memo": "",
             "absent": "",
@@ -644,11 +644,11 @@
             "isLeader": false
           },
           {
-            "name": "アマダ",
+            "name": "近藤",
             "role": "ｽｺｯﾌﾟﾏﾝ",
             "vehicle": "3ｔダンプユナ",
-            "isDriver": false,
-            "memo": "",
+            "isDriver": true,
+            "memo": "ランマ（西尾）",
             "absent": "",
             "isLeader": false
           }
@@ -705,11 +705,32 @@
         },
         "2026-12-07": {
           "works": [
-            "舗装工"
+            "舗装工",
+            "構造物設置"
           ],
           "machines": [
             {
               "name": "ﾌﾟﾚｰﾄ",
+              "qty": 1,
+              "carrier": "3ｔダンプユナ"
+            },
+            {
+              "name": "ﾕﾝﾎﾞ0.1",
+              "qty": 1,
+              "carrier": "3tスライド"
+            },
+            {
+              "name": "ﾗﾝﾏ",
+              "qty": 1,
+              "carrier": "3ｔダンプユナ"
+            },
+            {
+              "name": "パートナー",
+              "qty": 1,
+              "carrier": "3ｔダンプユナ"
+            },
+            {
+              "name": "発電機",
               "qty": 1,
               "carrier": "3ｔダンプユナ"
             }
@@ -723,7 +744,8 @@
             "乳剤一式",
             "ロールシート"
           ],
-          "dayNote": "水ポリ４本、舗装道具、"
+          "dayNote": "舗装道具、吊り具、セメント、混合燃料、水タンク300ℓ、水中ポンプ",
+          "gatherTime": "7:30"
         }
       },
       "shift": "昼",
@@ -7237,7 +7259,7 @@
             "role": "作業員",
             "vehicle": "Wキャブ",
             "isDriver": true,
-            "memo": "",
+            "memo": "砂、土嚢２袋、定規5ｃｍ真物２本ハンパ定規数本、舗装道具",
             "absent": "",
             "isLeader": false
           }
@@ -7336,6 +7358,11 @@
               "name": "AF45",
               "qty": 1,
               "carrier": "R1"
+            },
+            {
+              "name": "ｽﾌﾟﾚｲﾔｰ",
+              "qty": 1,
+              "carrier": "Wキャブ"
             }
           ],
           "supplies": [
@@ -7350,8 +7377,11 @@
             "シールコート一式",
             "砂",
             "乳剤一式",
-            "ロールシート"
-          ]
+            "ロールシート",
+            "下駄"
+          ],
+          "gatherTime": "6:30",
+          "dayNote": "定規真物２本、ハンパ定規数本　　　裏口から進入　約40ｍ2、約36ｍ2、約72ｍ2の３か所、ウスベニ２枚、グレーチング養生材"
         }
       },
       "shift": "昼",
@@ -19775,7 +19805,7 @@
         ],
         "2026-12-07": [
           {
-            "name": "近藤",
+            "name": "中川",
             "role": "作業員",
             "vehicle": "ハイエース",
             "isDriver": true,
@@ -19784,13 +19814,12 @@
             "isLeader": true
           },
           {
-            "name": "中川",
-            "role": "作業員",
+            "name": "アマダ",
+            "role": "",
             "vehicle": "",
             "isDriver": false,
             "memo": "",
-            "absent": "",
-            "isLeader": false
+            "absent": ""
           }
         ],
         "2026-12-08": [
@@ -19897,7 +19926,7 @@
             "name": "米倉",
             "role": "AFOP",
             "vehicle": "Wキャブ",
-            "isDriver": false,
+            "isDriver": true,
             "memo": "",
             "absent": ""
           }
@@ -20145,7 +20174,8 @@
           "works": [
             "準備工"
           ],
-          "dayNote": "規制車準備仙台銘板引き取り，測量"
+          "dayNote": "規制車準備仙台銘板引き取り，測量       ８時３０分常盤事務所集合",
+          "gatherTime": "8:00"
         },
         "2026-12-08": {
           "works": [
@@ -24216,9 +24246,9 @@
   "actuals": {},
   "excl": [],
   "weekBase": "2026-11-09",
-  "fiveBase": "2026-12-04",
+  "fiveBase": "2026-12-05",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/4 20:07:35",
-  "_savedAt": "2026/12/4 20:07:35"
+  "lastSaved": "2026/12/5 21:26:54",
+  "_savedAt": "2026/12/5 21:26:54"
 }

@@ -20030,15 +20030,15 @@
             "role": "ﾛｰﾗｰﾏﾝ",
             "vehicle": "P5",
             "isDriver": true,
-            "memo": "",
+            "memo": "朝一４TD、吊り具２個、ランマーを西尾へ返却後、0.5タイヤショベル引き取り後AF60ピストン",
             "absent": "",
             "isLeader": false
           },
           {
             "name": "中川",
             "role": "誘導員",
-            "vehicle": "2tダンプ",
-            "isDriver": false,
+            "vehicle": "Wキャブ",
+            "isDriver": true,
             "memo": "",
             "absent": "",
             "isLeader": false
@@ -20046,7 +20046,7 @@
           {
             "name": "大竹",
             "role": "ｽｺｯﾌﾟﾏﾝ",
-            "vehicle": "P5",
+            "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
             "absent": "",
@@ -20091,8 +20091,8 @@
           {
             "name": "米倉",
             "role": "AFOP",
-            "vehicle": "Wキャブ",
-            "isDriver": true,
+            "vehicle": "ハイエース",
+            "isDriver": false,
             "memo": "",
             "absent": ""
           },
@@ -20117,7 +20117,7 @@
             "role": "運搬員",
             "vehicle": "P7",
             "isDriver": true,
-            "memo": "",
+            "memo": "搬入",
             "absent": ""
           }
         ],
@@ -24463,6 +24463,6 @@
   "fiveBase": "2026-12-07",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/7 21:12:54",
-  "_savedAt": "2026/12/7 21:12:54"
+  "lastSaved": "2026/12/7 23:28:38",
+  "_savedAt": "2026/12/7 23:28:38"
 }

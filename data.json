@@ -1,14 +1,14 @@
 {
   "sites": [
     {
-      "id": "2",
+      "id": "3",
       "days": [
-        "2026-12-17"
+        "2026-12-19"
       ],
       "assigns": {},
       "dayData": {},
       "shift": "昼",
-      "place": "扇",
+      "place": "四街道",
       "prime": "匠翔工業",
       "contact": "",
       "contactManual": "",
@@ -25,15 +25,62 @@
       "enShoo": false
     },
     {
-      "id": "1",
+      "id": "2",
       "days": [
-        "2026-12-15"
+        "2026-12-19"
       ],
+      "assigns": {},
+      "dayData": {},
+      "shift": "昼",
+      "place": "レンゴー",
+      "prime": "常盤工業",
+      "contact": "",
+      "contactManual": "",
+      "contactTel": "",
+      "ourContact": "",
+      "leader": "",
+      "works": [],
+      "machines": [],
+      "gatherTime": "",
+      "gatherType": "集合",
+      "note": "",
+      "okiba": "",
+      "kaisou": "",
+      "enShoo": false
+    },
+    {
+      "id": "1",
+      "days": [],
       "assigns": {},
       "dayData": {},
       "shift": "昼",
       "place": "",
       "prime": "",
+      "contact": "",
+      "contactManual": "",
+      "contactTel": "",
+      "ourContact": "",
+      "leader": "",
+      "works": [],
+      "machines": [],
+      "gatherTime": "",
+      "gatherType": "集合",
+      "note": "",
+      "okiba": "",
+      "kaisou": "",
+      "enShoo": false
+    },
+    {
+      "id": "2",
+      "days": [
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "assigns": {},
+      "dayData": {},
+      "shift": "昼",
+      "place": "扇",
+      "prime": "匠翔工業",
       "contact": "",
       "contactManual": "",
       "contactTel": "",
@@ -275,7 +322,8 @@
             "vehicle": "4tダンプ",
             "isDriver": true,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": true
           },
           {
             "name": "佐藤",
@@ -283,16 +331,18 @@
             "vehicle": "4tダンプ",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           }
-        ]
+        ],
+        "2026-12-14": []
       },
       "dayData": {
         "2026-12-11": {
           "works": [
             "準備工"
           ],
-          "dayNote": "西尾から枝切機　　　帰り仙台名鈑（保安材）",
+          "dayNote": "西尾から枝切機　　　帰り仙台名鈑（保安材）　　スコップ、ほうき",
           "supplies": [
             "清掃用具一式",
             "根庫"
@@ -300,17 +350,344 @@
         },
         "2026-12-14": {
           "works": [
-            "路盤工",
-            "舗装工"
+            "打替え舗装"
           ],
           "machines": [
             {
               "name": "AF30",
               "qty": 1,
               "carrier": "レンジャー"
+            },
+            {
+              "name": "ﾌﾟﾚｰﾄ",
+              "qty": 2,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "ﾕﾝﾎﾞ0.1",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "ｻｲﾄﾞﾛｰﾗｰ",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "ﾗﾝﾏ",
+              "qty": 1,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "ｽﾌﾟﾚｲﾔｰ",
+              "qty": 1,
+              "carrier": "2tダンプ"
+            },
+            {
+              "name": "発電機",
+              "qty": 1,
+              "carrier": "Wキャブ"
             }
           ],
-          "dayNote": "歩道"
+          "dayNote": "歩道舗装、　　　　砂、水タンク300ℓ、水中ポンプ、乳剤ドラム、ウスベニ２枚、植樹型枠4ｃｍ",
+          "supplies": [
+            "根庫",
+            "清掃用具一式",
+            "台車",
+            "養生一式",
+            "ハンドスイーパー",
+            "定規",
+            "防炎シート",
+            "シールコート一式",
+            "砂",
+            "乳剤一式",
+            "糸張りくん",
+            "寒水粉",
+            "ロールシート",
+            "下駄",
+            "水タンク"
+          ]
+        },
+        "2026-12-15": {
+          "works": [
+            "打替え舗装"
+          ],
+          "machines": [
+            {
+              "name": "ﾌﾟﾚｰﾄ",
+              "qty": 2,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "ﾕﾝﾎﾞ0.1",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "ｻｲﾄﾞﾛｰﾗｰ",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "ﾗﾝﾏ",
+              "qty": 1,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "ｽﾌﾟﾚｲﾔｰ",
+              "qty": 1,
+              "carrier": "2tダンプ"
+            },
+            {
+              "name": "発電機",
+              "qty": 1,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "AF30",
+              "qty": 1,
+              "carrier": "レンジャー"
+            }
+          ],
+          "dayNote": "砂、水タンク300ℓ、水中ポンプ、乳剤ドラム、ウスベニ２枚、植樹型枠4ｃｍ",
+          "supplies": [
+            "根庫",
+            "清掃用具一式",
+            "台車",
+            "養生一式",
+            "ハンドスイーパー",
+            "定規",
+            "防炎シート",
+            "シールコート一式",
+            "砂",
+            "乳剤一式",
+            "糸張りくん",
+            "寒水粉",
+            "ロールシート",
+            "下駄",
+            "水タンク"
+          ]
+        },
+        "2026-12-16": {
+          "dayNote": "砂、水タンク300ℓ、水中ポンプ、乳剤ドラム、ウスベニ２枚、植樹型枠4ｃｍ",
+          "works": [
+            "打替え舗装"
+          ],
+          "machines": [
+            {
+              "name": "ﾌﾟﾚｰﾄ",
+              "qty": 2,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "ﾕﾝﾎﾞ0.1",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "ｻｲﾄﾞﾛｰﾗｰ",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "ﾗﾝﾏ",
+              "qty": 1,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "ｽﾌﾟﾚｲﾔｰ",
+              "qty": 1,
+              "carrier": "2tダンプ"
+            },
+            {
+              "name": "発電機",
+              "qty": 1,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "AF30",
+              "qty": 1,
+              "carrier": "レンジャー"
+            }
+          ],
+          "supplies": [
+            "根庫",
+            "清掃用具一式",
+            "台車",
+            "養生一式",
+            "ハンドスイーパー",
+            "定規",
+            "防炎シート",
+            "シールコート一式",
+            "砂",
+            "乳剤一式",
+            "糸張りくん",
+            "寒水粉",
+            "ロールシート",
+            "下駄",
+            "水タンク"
+          ]
+        },
+        "2026-12-17": {
+          "works": [
+            "切削",
+            "舗装工"
+          ],
+          "machines": [
+            {
+              "name": "ﾌﾟﾚｰﾄ",
+              "qty": 2,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "ﾕﾝﾎﾞ0.1",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "ｻｲﾄﾞﾛｰﾗｰ",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "ﾗﾝﾏ",
+              "qty": 1,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "コンバインド4.0",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "９tタイヤ",
+              "qty": 1,
+              "carrier": "P5"
+            },
+            {
+              "name": "ショベル0.5",
+              "qty": 1,
+              "carrier": "レンジャー"
+            },
+            {
+              "name": "発電機",
+              "qty": 1,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "電動ハンマー",
+              "qty": 1,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "AF60",
+              "qty": 1,
+              "carrier": "S8"
+            }
+          ],
+          "supplies": [
+            "根庫",
+            "清掃用具一式",
+            "台車",
+            "養生一式",
+            "ハンドスイーパー",
+            "定規",
+            "防炎シート",
+            "砂",
+            "乳剤一式",
+            "糸張りくん",
+            "寒水粉",
+            "下駄"
+          ],
+          "dayNote": "ウスベニ２枚、定規40？"
+        },
+        "2026-12-18": {
+          "works": [
+            "掘削",
+            "舗装工"
+          ],
+          "machines": [
+            {
+              "name": "ﾌﾟﾚｰﾄ",
+              "qty": 2,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "ﾕﾝﾎﾞ0.1",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "ｻｲﾄﾞﾛｰﾗｰ",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "ﾗﾝﾏ",
+              "qty": 1,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "AF60",
+              "qty": 1,
+              "carrier": "S8"
+            },
+            {
+              "name": "９tタイヤ",
+              "qty": 1,
+              "carrier": "P5"
+            },
+            {
+              "name": "コンバインド4.0",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "発電機",
+              "qty": 1,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "電動ハンマー",
+              "qty": 1,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "ショベル0.5",
+              "qty": 1,
+              "carrier": "レンジャー"
+            }
+          ],
+          "supplies": [
+            "根庫",
+            "清掃用具一式",
+            "台車",
+            "養生一式",
+            "ハンドスイーパー",
+            "定規",
+            "防炎シート",
+            "シールコート一式",
+            "砂",
+            "乳剤一式",
+            "寒水粉",
+            "下駄"
+          ],
+          "dayNote": "ウスベニ２枚、定規40？"
         }
       },
       "shift": "昼",
@@ -14517,264 +14894,6 @@
     {
       "id": "1",
       "days": [
-        "2026-08-17",
-        "2026-08-18"
-      ],
-      "assigns": {
-        "2026-08-17": [
-          {
-            "name": "阿部",
-            "role": "作業員",
-            "vehicle": "ハイエース",
-            "isDriver": true,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
-            "name": "駒田",
-            "role": "重機OP",
-            "vehicle": "レンジャー",
-            "isDriver": true,
-            "memo": "",
-            "absent": "",
-            "isLeader": true
-          },
-          {
-            "name": "中川",
-            "role": "作業員",
-            "vehicle": "Wキャブ",
-            "isDriver": true,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
-            "name": "大竹",
-            "role": "作業員",
-            "vehicle": "ハイエース",
-            "isDriver": false,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
-            "name": "佐藤",
-            "role": "作業員",
-            "vehicle": "ハイエース",
-            "isDriver": false,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
-            "name": "アグン",
-            "role": "作業員",
-            "vehicle": "Wキャブ",
-            "isDriver": false,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
-            "name": "アリヤ",
-            "role": "作業員",
-            "vehicle": "Wキャブ",
-            "isDriver": false,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
-            "name": "アマダ",
-            "role": "作業員",
-            "vehicle": "Wキャブ",
-            "isDriver": false,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          }
-        ],
-        "2026-08-18": [
-          {
-            "name": "阿部",
-            "role": "AFOP",
-            "vehicle": "レンジャー",
-            "isDriver": true,
-            "memo": "セット",
-            "absent": "",
-            "isLeader": false
-          },
-          {
-            "name": "駒田",
-            "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "大型",
-            "isDriver": true,
-            "memo": "60⇆事務所　定規15本AFアイロン下",
-            "absent": "",
-            "isLeader": true
-          },
-          {
-            "name": "中川",
-            "role": "ｽｺｯﾌﾟﾏﾝ",
-            "vehicle": "Wキャブ",
-            "isDriver": true,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
-            "name": "大竹",
-            "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "大型",
-            "isDriver": false,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
-            "name": "佐藤",
-            "role": "ﾌﾟﾚｰﾄ",
-            "vehicle": "大型",
-            "isDriver": false,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
-            "name": "アリヤ",
-            "role": "作業員",
-            "vehicle": "Wキャブ",
-            "isDriver": false,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
-            "name": "アマダ",
-            "role": "ｽｺｯﾌﾟﾏﾝ",
-            "vehicle": "Wキャブ",
-            "isDriver": false,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
-            "name": "ハオ",
-            "role": "AFOP",
-            "vehicle": "レンジャー",
-            "isDriver": false,
-            "memo": "",
-            "absent": ""
-          },
-          {
-            "name": "アグン",
-            "role": "ﾌﾟﾚｰﾄ",
-            "vehicle": "Wキャブ",
-            "isDriver": false,
-            "memo": "",
-            "absent": ""
-          },
-          {
-            "name": "樋口",
-            "role": "ﾛｰﾗｰﾏﾝ",
-            "vehicle": "大型",
-            "isDriver": true,
-            "memo": "9TR→ユナ燃料満タン",
-            "absent": ""
-          }
-        ]
-      },
-      "dayData": {
-        "2026-08-17": {
-          "works": [
-            "路盤工"
-          ],
-          "machines": [
-            {
-              "name": "ﾌﾟﾚｰﾄ",
-              "qty": 2,
-              "carrier": "Wキャブ"
-            },
-            {
-              "name": "ﾕﾝﾎﾞ0.1",
-              "qty": 1,
-              "carrier": "レンジャー"
-            },
-            {
-              "name": "コンバインド4.0",
-              "qty": 1,
-              "carrier": "レンジャー"
-            },
-            {
-              "name": "ﾗﾝﾏ",
-              "qty": 1,
-              "carrier": "Wキャブ"
-            }
-          ],
-          "supplies": [
-            "養生一式",
-            "糸張りくん"
-          ],
-          "gatherTime": "6:30"
-        },
-        "2026-08-18": {
-          "works": [
-            "舗装工"
-          ],
-          "dayNote": "基層・表層　相澤８t常用4台済み・定規15本+くず・ピン、釘",
-          "machines": [
-            {
-              "name": "ﾌﾟﾚｰﾄ",
-              "qty": 1,
-              "carrier": "Wキャブ"
-            },
-            {
-              "name": "ﾕﾝﾎﾞ0.1",
-              "qty": 1,
-              "carrier": "レンジャー"
-            },
-            {
-              "name": "コンバインド4.0",
-              "qty": 1,
-              "carrier": "レンジャー"
-            },
-            {
-              "name": "９tタイヤ",
-              "qty": 1,
-              "carrier": "大型"
-            },
-            {
-              "name": "AF60",
-              "qty": 1,
-              "carrier": "大型"
-            }
-          ],
-          "gatherTime": "6:30"
-        }
-      },
-      "shift": "昼",
-      "place": "レンゴー岩井西高",
-      "prime": "常盤茨",
-      "contact": "佐藤",
-      "contactManual": "",
-      "contactTel": "",
-      "ourContact": "阿部",
-      "leader": "",
-      "works": [
-        "舗装工"
-      ],
-      "machines": [],
-      "gatherTime": "",
-      "gatherType": "集合",
-      "note": "",
-      "okiba": "有",
-      "kaisou": "○",
-      "enShoo": false
-    },
-    {
-      "id": "1",
-      "days": [
         "2026-08-19",
         "2026-08-20",
         "2026-08-21",
@@ -20006,7 +20125,7 @@
           {
             "name": "阿部",
             "role": "ﾛｰﾗｰﾏﾝ",
-            "vehicle": "規制車",
+            "vehicle": "ハイエース",
             "isDriver": true,
             "memo": "",
             "absent": ""
@@ -20031,22 +20150,22 @@
             "name": "近藤",
             "role": "ﾛｰﾗｰﾏﾝ",
             "vehicle": "P5",
-            "isDriver": false,
+            "isDriver": true,
             "memo": "",
             "absent": ""
           },
           {
             "name": "中川",
             "role": "誘導員",
-            "vehicle": "2tダンプ",
-            "isDriver": false,
+            "vehicle": "Wキャブ",
+            "isDriver": true,
             "memo": "",
             "absent": ""
           },
           {
             "name": "大竹",
             "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "Wキャブ",
+            "vehicle": "ハイエース",
             "isDriver": false,
             "memo": "",
             "absent": ""
@@ -20054,7 +20173,7 @@
           {
             "name": "菅沼",
             "role": "ﾌﾟﾚｰﾄ",
-            "vehicle": "P5",
+            "vehicle": "ハイエース",
             "isDriver": false,
             "memo": "",
             "absent": ""
@@ -20070,7 +20189,7 @@
           {
             "name": "アリヤ",
             "role": "ｽｺｯﾌﾟﾏﾝ",
-            "vehicle": "2tダンプ",
+            "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
             "absent": ""
@@ -20086,8 +20205,8 @@
           {
             "name": "米倉",
             "role": "AFOP",
-            "vehicle": "Wキャブ",
-            "isDriver": true,
+            "vehicle": "ハイエース",
+            "isDriver": false,
             "memo": "",
             "absent": ""
           }
@@ -20363,6 +20482,16 @@
               "name": "ショベル0.5",
               "qty": 1,
               "carrier": ""
+            },
+            {
+              "name": "発電機",
+              "qty": 1,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "電動ハンマー",
+              "qty": 1,
+              "carrier": "Wキャブ"
             }
           ]
         },
@@ -24334,6 +24463,6 @@
   "fiveBase": "2026-12-07",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/7 20:41:06",
-  "_savedAt": "2026/12/7 20:41:06"
+  "lastSaved": "2026/12/7 21:12:54",
+  "_savedAt": "2026/12/7 21:12:54"
 }

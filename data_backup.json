@@ -20037,7 +20037,7 @@
           {
             "name": "中川",
             "role": "誘導員",
-            "vehicle": "Wキャブ",
+            "vehicle": "2tダンプ",
             "isDriver": true,
             "memo": "",
             "absent": "",
@@ -20099,8 +20099,8 @@
           {
             "name": "ハオ",
             "role": "作業員",
-            "vehicle": "ハイエース",
-            "isDriver": false,
+            "vehicle": "Wキャブ",
+            "isDriver": true,
             "memo": "",
             "absent": ""
           },
@@ -24460,9 +24460,9 @@
   "actuals": {},
   "excl": [],
   "weekBase": "2026-11-09",
-  "fiveBase": "2026-12-07",
+  "fiveBase": "2026-12-08",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/7 23:33:04",
-  "_savedAt": "2026/12/7 23:33:04"
+  "lastSaved": "2026/12/8 6:31:45",
+  "_savedAt": "2026/12/8 6:31:45"
 }

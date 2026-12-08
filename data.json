@@ -5015,72 +5015,72 @@
         "2026-12-10": [
           {
             "name": "阿部",
-            "role": "",
-            "vehicle": "",
-            "isDriver": false,
+            "role": "作業員",
+            "vehicle": "2tダンプ",
+            "isDriver": true,
             "memo": "",
             "absent": ""
           },
           {
             "name": "駒田",
-            "role": "",
-            "vehicle": "",
-            "isDriver": false,
+            "role": "ﾚｰｷﾏﾝ",
+            "vehicle": "R8",
+            "isDriver": true,
             "memo": "",
             "absent": ""
           },
           {
             "name": "小松﨑",
-            "role": "",
-            "vehicle": "",
-            "isDriver": false,
+            "role": "ﾚｰｷﾏﾝ",
+            "vehicle": "R1",
+            "isDriver": true,
             "memo": "",
             "absent": ""
           },
           {
             "name": "大竹",
-            "role": "",
-            "vehicle": "",
+            "role": "ｽｺｯﾌﾟﾏﾝ",
+            "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
             "absent": ""
           },
           {
             "name": "菅沼",
-            "role": "",
-            "vehicle": "",
+            "role": "ﾌﾟﾚｰﾄ",
+            "vehicle": "2tダンプ",
             "isDriver": false,
             "memo": "",
             "absent": ""
           },
           {
             "name": "アグン",
-            "role": "",
-            "vehicle": "",
+            "role": "ﾌﾟﾚｰﾄ",
+            "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
             "absent": ""
           },
           {
             "name": "アリヤ",
-            "role": "",
-            "vehicle": "",
+            "role": "ｽｺｯﾌﾟﾏﾝ",
+            "vehicle": "R1",
             "isDriver": false,
             "memo": "",
             "absent": ""
           },
           {
             "name": "近藤",
-            "role": "",
-            "vehicle": "",
-            "isDriver": false,
+            "role": "ﾛｰﾗｰﾏﾝ",
+            "vehicle": "Wキャブ",
+            "isDriver": true,
             "memo": "",
             "absent": ""
           },
           {
             "name": "米倉",
-            "role": "",
-            "vehicle": "",
+            "role": "AFOP",
+            "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
             "absent": ""
@@ -5483,9 +5483,57 @@
         },
         "2026-12-10": {
           "works": [
-            "切削",
             "舗装工"
-          ]
+          ],
+          "machines": [
+            {
+              "name": "ﾌﾟﾚｰﾄ",
+              "qty": 2,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "ﾕﾝﾎﾞ0.1",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "ｻｲﾄﾞﾛｰﾗｰ",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "ﾗﾝﾏ",
+              "qty": 1,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "AF45",
+              "qty": 1,
+              "carrier": "R8"
+            },
+            {
+              "name": "発電機",
+              "qty": 1,
+              "carrier": "2tダンプ"
+            }
+          ],
+          "gatherTime": "7:00",
+          "supplies": [
+            "根庫",
+            "清掃用具一式",
+            "台車",
+            "養生一式",
+            "ハンドスイーパー",
+            "定規",
+            "防炎シート",
+            "水タンク"
+          ],
+          "dayNote": "歩道舗装　　　ハンパ定規数本、水タンク500ｌ、水中ポンプ、発電機、ウスベニ２枚、"
         },
         "2026-12-05": {
           "works": [
@@ -20125,10 +20173,11 @@
           {
             "name": "阿部",
             "role": "ﾛｰﾗｰﾏﾝ",
-            "vehicle": "ハイエース",
+            "vehicle": "Wキャブ",
             "isDriver": true,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "駒田",
@@ -20136,7 +20185,8 @@
             "vehicle": "R1",
             "isDriver": true,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": true
           },
           {
             "name": "小松﨑",
@@ -20144,7 +20194,8 @@
             "vehicle": "規制車",
             "isDriver": true,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "近藤",
@@ -20152,39 +20203,44 @@
             "vehicle": "P5",
             "isDriver": true,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "中川",
             "role": "誘導員",
-            "vehicle": "Wキャブ",
+            "vehicle": "3ｔダンプユナ",
             "isDriver": true,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "大竹",
             "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "ハイエース",
+            "vehicle": "",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "菅沼",
             "role": "ﾌﾟﾚｰﾄ",
-            "vehicle": "ハイエース",
+            "vehicle": "P5",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "アグン",
             "role": "ﾌﾟﾚｰﾄ",
-            "vehicle": "Wキャブ",
+            "vehicle": "3ｔダンプユナ",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "アリヤ",
@@ -20192,7 +20248,8 @@
             "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "アマダ",
@@ -20200,15 +20257,17 @@
             "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "米倉",
             "role": "AFOP",
-            "vehicle": "ハイエース",
+            "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           }
         ],
         "2026-12-10": [
@@ -20459,11 +20518,6 @@
               "carrier": "R1"
             },
             {
-              "name": "ｻｲﾄﾞﾛｰﾗｰ",
-              "qty": 1,
-              "carrier": "R1"
-            },
-            {
               "name": "ﾗﾝﾏ",
               "qty": 1,
               "carrier": "Wキャブ"
@@ -20493,7 +20547,9 @@
               "qty": 1,
               "carrier": "Wキャブ"
             }
-          ]
+          ],
+          "gatherTime": "7:30",
+          "dayNote": "トラチョッキ"
         },
         "2026-12-10": {
           "works": [
@@ -24463,6 +24519,6 @@
   "fiveBase": "2026-12-08",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/8 9:14:07",
-  "_savedAt": "2026/12/8 9:14:07"
+  "lastSaved": "2026/12/8 19:16:57",
+  "_savedAt": "2026/12/8 19:16:57"
 }

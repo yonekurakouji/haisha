@@ -415,7 +415,7 @@
             "定規",
             "砂"
           ],
-          "dayNote": "パートナー、大バール、吊り具、水平器、水糸、長めの鉄ピン、レベル、防炎シート大きめ（生コン用）、砂１トンパック、セメント8袋、定規８本とハンパ定規数本、ウスベニ、リールホース、大貫、杭、コンクリート釘、"
+          "dayNote": "パートナー、大バール、吊り具、水平器、水糸、長めの鉄ピン、レベル、ブルーシート（生コン用）、砂１トンパック、セメント8袋、定規８本とハンパ定規数本、ウスベニ、リールホース、大貫、杭、コンクリート釘、"
         }
       },
       "shift": "昼",
@@ -5149,20 +5149,11 @@
           {
             "name": "駒田",
             "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "R8",
-            "isDriver": true,
-            "memo": "",
-            "absent": "",
-            "isLeader": true
-          },
-          {
-            "name": "小松﨑",
-            "role": "ﾛｰﾗｰﾏﾝ",
             "vehicle": "R2",
             "isDriver": true,
             "memo": "ユナイトから2.5CR、プレート２台、0.5タイヤショベル引き取り",
             "absent": "",
-            "isLeader": false
+            "isLeader": true
           },
           {
             "name": "菅沼",
@@ -5177,15 +5168,6 @@
             "name": "アグン",
             "role": "ﾌﾟﾚｰﾄ",
             "vehicle": "3tスライド",
-            "isDriver": false,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
-            "name": "米倉",
-            "role": "AFOP",
-            "vehicle": "ハイエース",
             "isDriver": false,
             "memo": "",
             "absent": "",
@@ -5220,6 +5202,14 @@
             "role": "ｽｺｯﾌﾟﾏﾝ",
             "vehicle": "ハイエース",
             "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "阿部",
+            "role": "ﾛｰﾗｰﾏﾝ",
+            "vehicle": "R8",
+            "isDriver": true,
             "memo": "",
             "absent": ""
           }
@@ -5338,16 +5328,16 @@
         "2026-12-12": [
           {
             "name": "阿部",
-            "role": "",
+            "role": "ﾛｰﾗｰﾏﾝ",
             "vehicle": "3tスライド",
-            "isDriver": true,
+            "isDriver": false,
             "memo": "",
             "absent": "",
             "isLeader": true
           },
           {
             "name": "小松﨑",
-            "role": "",
+            "role": "ﾚｰｷﾏﾝ",
             "vehicle": "R1",
             "isDriver": true,
             "memo": "",
@@ -5356,7 +5346,7 @@
           },
           {
             "name": "近藤",
-            "role": "",
+            "role": "ﾛｰﾗｰﾏﾝ",
             "vehicle": "P5",
             "isDriver": true,
             "memo": "",
@@ -5365,8 +5355,8 @@
           },
           {
             "name": "大竹",
-            "role": "",
-            "vehicle": "3tスライド",
+            "role": "ﾚｰｷﾏﾝ",
+            "vehicle": "R1",
             "isDriver": false,
             "memo": "",
             "absent": "",
@@ -5374,7 +5364,7 @@
           },
           {
             "name": "佐藤",
-            "role": "",
+            "role": "ｽｺｯﾌﾟﾏﾝ",
             "vehicle": "P5",
             "isDriver": false,
             "memo": "",
@@ -5383,7 +5373,7 @@
           },
           {
             "name": "アグン",
-            "role": "",
+            "role": "ﾌﾟﾚｰﾄ",
             "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
@@ -5392,7 +5382,7 @@
           },
           {
             "name": "アリヤ",
-            "role": "",
+            "role": "ﾌﾟﾚｰﾄ",
             "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
@@ -5413,6 +5403,14 @@
             "role": "AFOP",
             "vehicle": "Wキャブ",
             "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "中川",
+            "role": "ｽｺｯﾌﾟﾏﾝ",
+            "vehicle": "3tスライド",
+            "isDriver": true,
             "memo": "",
             "absent": ""
           }
@@ -20688,15 +20686,6 @@
         ],
         "2026-12-10": [
           {
-            "name": "阿部",
-            "role": "ﾛｰﾗｰﾏﾝ",
-            "vehicle": "規制車",
-            "isDriver": true,
-            "memo": "",
-            "absent": "",
-            "isLeader": true
-          },
-          {
             "name": "近藤",
             "role": "ﾛｰﾗｰﾏﾝ",
             "vehicle": "P5",
@@ -20708,7 +20697,7 @@
           {
             "name": "大竹",
             "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "Wキャブ",
+            "vehicle": "規制車",
             "isDriver": false,
             "memo": "",
             "absent": "",
@@ -20744,7 +20733,7 @@
           {
             "name": "樋口",
             "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "R1",
+            "vehicle": "規制車",
             "isDriver": true,
             "memo": "",
             "absent": "",
@@ -20758,6 +20747,23 @@
             "memo": "",
             "absent": "",
             "isLeader": false
+          },
+          {
+            "name": "小松﨑",
+            "role": "ﾛｰﾗｰﾏﾝ",
+            "vehicle": "R1",
+            "isDriver": true,
+            "memo": "",
+            "absent": "",
+            "isLeader": true
+          },
+          {
+            "name": "米倉",
+            "role": "AFOP",
+            "vehicle": "Wキャブ",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
           }
         ]
       },
@@ -24394,6 +24400,16 @@
       "group": "helper",
       "hireDate": "",
       "email": ""
+    },
+    {
+      "no": "013",
+      "name": "櫻井",
+      "fullName": "櫻井",
+      "kana": "",
+      "birth": "",
+      "group": "helper",
+      "hireDate": "",
+      "email": ""
     }
   ],
   "roles": [
@@ -25049,6 +25065,6 @@
   "fiveBase": "2026-12-09",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/9 12:01:52",
-  "_savedAt": "2026/12/9 12:01:52"
+  "lastSaved": "2026/12/9 13:16:31",
+  "_savedAt": "2026/12/9 13:16:31"
 }

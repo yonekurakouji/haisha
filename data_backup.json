@@ -5127,20 +5127,13 @@
         ],
         "2026-12-10": [
           {
-            "name": "阿部",
-            "role": "作業員",
-            "vehicle": "2tダンプ",
-            "isDriver": true,
-            "memo": "",
-            "absent": ""
-          },
-          {
             "name": "駒田",
             "role": "ﾚｰｷﾏﾝ",
             "vehicle": "R8",
             "isDriver": true,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": true
           },
           {
             "name": "小松﨑",
@@ -5148,7 +5141,8 @@
             "vehicle": "R1",
             "isDriver": true,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "大竹",
@@ -5156,7 +5150,8 @@
             "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "菅沼",
@@ -5164,7 +5159,8 @@
             "vehicle": "2tダンプ",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "アグン",
@@ -5172,7 +5168,8 @@
             "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "アリヤ",
@@ -5180,7 +5177,8 @@
             "vehicle": "R1",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "近藤",
@@ -5188,7 +5186,8 @@
             "vehicle": "Wキャブ",
             "isDriver": true,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "米倉",
@@ -5196,7 +5195,8 @@
             "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           }
         ],
         "2026-12-11": [
@@ -9621,7 +9621,8 @@
         "2026-10-22",
         "2026-11-04",
         "2026-11-05",
-        "2026-11-17"
+        "2026-11-17",
+        "2026-12-09"
       ],
       "assigns": {
         "2026-10-09": [
@@ -9811,6 +9812,80 @@
             "memo": "",
             "absent": ""
           }
+        ],
+        "2026-12-09": [
+          {
+            "name": "阿部",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "駒田",
+            "role": "",
+            "vehicle": "",
+            "isDriver": true,
+            "memo": "２トンユニック、２次製品引き取り",
+            "absent": "",
+            "isLeader": true
+          },
+          {
+            "name": "小松﨑",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "近藤",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "２次製品引き取り",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "中川",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "アグン",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "アリヤ",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "アマダ",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "２次製品引き取り",
+            "absent": "",
+            "isLeader": false
+          }
         ]
       },
       "dayData": {
@@ -9849,6 +9924,17 @@
         "2026-11-17": {
           "gatherTime": "8:00",
           "dayNote": "ハンパ定規置き場整理、酸素ボンベ交換"
+        },
+        "2026-12-09": {
+          "dayNote": "２次製品引き取り、整理、補充、プレートとパートナー修理　　",
+          "machines": [
+            {
+              "name": "2ｔユニック",
+              "qty": 1,
+              "carrier": ""
+            }
+          ],
+          "gatherTime": "8:00"
         }
       },
       "shift": "昼",
@@ -20863,7 +20949,8 @@
             }
           ],
           "gatherTime": "7:30",
-          "dayNote": "トラチョッキ"
+          "dayNote": "トラチョッキ",
+          "cancelled": true
         },
         "2026-12-10": {
           "works": [
@@ -24179,6 +24266,16 @@
       "group": "office",
       "hireDate": "2026-03-09",
       "email": "butabutajintan0923@gmail.com"
+    },
+    {
+      "no": "024",
+      "name": "佐藤（壱）",
+      "fullName": "佐藤（壱）",
+      "kana": "",
+      "birth": "",
+      "group": "helper",
+      "hireDate": "",
+      "email": ""
     }
   ],
   "roles": [
@@ -24235,7 +24332,8 @@
     "コアカッター",
     "舗装カッター",
     "R2",
-    "0.4BH"
+    "0.4BH",
+    "2ｔユニック"
   ],
   "vehicles": [
     {
@@ -24830,9 +24928,9 @@
   "actuals": {},
   "excl": [],
   "weekBase": "2026-11-09",
-  "fiveBase": "2026-12-08",
+  "fiveBase": "2026-12-09",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/9 9:08:32",
-  "_savedAt": "2026/12/9 9:08:32"
+  "lastSaved": "2026/12/9 10:28:33",
+  "_savedAt": "2026/12/9 10:28:33"
 }

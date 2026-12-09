@@ -5151,14 +5151,14 @@
             "role": "ﾚｰｷﾏﾝ",
             "vehicle": "R2",
             "isDriver": true,
-            "memo": "ユナイトから2.5CR、プレート２台、0.5タイヤショベル引き取り",
+            "memo": "",
             "absent": "",
             "isLeader": true
           },
           {
             "name": "菅沼",
             "role": "ﾌﾟﾚｰﾄ",
-            "vehicle": "3ｔダンプユナ",
+            "vehicle": "4tダンプ",
             "isDriver": false,
             "memo": "",
             "absent": "",
@@ -5167,7 +5167,7 @@
           {
             "name": "アグン",
             "role": "ﾌﾟﾚｰﾄ",
-            "vehicle": "3tスライド",
+            "vehicle": "3ｔダンプユナ",
             "isDriver": false,
             "memo": "",
             "absent": "",
@@ -5176,15 +5176,15 @@
           {
             "name": "佐藤（壱）",
             "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "3tスライド",
+            "vehicle": "3ｔダンプユナ",
             "isDriver": true,
-            "memo": "舗装道具、ハンパ定規数本、水タンク500ｌ、水中ポンプ、発電機、ウスベニ２枚",
+            "memo": "舗装道具、ハンパ定規数本、水タンク500ｌ、水中ポンプ、発電機、ウスベニ２枚,スプレイヤー、砂",
             "absent": ""
           },
           {
             "name": "中川",
             "role": "重機OP",
-            "vehicle": "3ｔダンプユナ",
+            "vehicle": "4tダンプ",
             "isDriver": true,
             "memo": "ショベルオペ、３TDで合材供給あり",
             "absent": ""
@@ -5192,15 +5192,15 @@
           {
             "name": "関",
             "role": "ｽｺｯﾌﾟﾏﾝ",
-            "vehicle": "ハイエース",
+            "vehicle": "2tダンプ",
             "isDriver": true,
-            "memo": "",
+            "memo": "3ｃｍ定規10本とハンパ定規数本、5ｃｍ定規５本とハンパ定規数本",
             "absent": ""
           },
           {
             "name": "ティ",
             "role": "ｽｺｯﾌﾟﾏﾝ",
-            "vehicle": "ハイエース",
+            "vehicle": "R2",
             "isDriver": false,
             "memo": "",
             "absent": ""
@@ -5208,8 +5208,8 @@
           {
             "name": "阿部",
             "role": "ﾛｰﾗｰﾏﾝ",
-            "vehicle": "R8",
-            "isDriver": true,
+            "vehicle": "2tダンプ",
+            "isDriver": false,
             "memo": "",
             "absent": ""
           },
@@ -5217,6 +5217,14 @@
             "name": "櫻井",
             "role": "AFOP",
             "vehicle": "各自(自分の車)",
+            "isDriver": true,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "横田",
+            "role": "",
+            "vehicle": "R8",
             "isDriver": true,
             "memo": "",
             "absent": ""
@@ -5729,17 +5737,17 @@
             {
               "name": "ﾕﾝﾎﾞ0.1",
               "qty": 1,
-              "carrier": "R2"
+              "carrier": "R8"
             },
             {
               "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
               "qty": 1,
-              "carrier": "R2"
+              "carrier": "R8"
             },
             {
               "name": "ｻｲﾄﾞﾛｰﾗｰ",
               "qty": 1,
-              "carrier": "R2"
+              "carrier": "R8"
             },
             {
               "name": "ﾗﾝﾏ",
@@ -5749,7 +5757,7 @@
             {
               "name": "AF45",
               "qty": 1,
-              "carrier": "R8"
+              "carrier": "R2"
             },
             {
               "name": "発電機",
@@ -5759,7 +5767,12 @@
             {
               "name": "ショベル0.5",
               "qty": 1,
-              "carrier": "R2"
+              "carrier": "R8"
+            },
+            {
+              "name": "ｽﾌﾟﾚｲﾔｰ",
+              "qty": 1,
+              "carrier": "3tスライド"
             }
           ],
           "gatherTime": "7:00",
@@ -5771,7 +5784,9 @@
             "ハンドスイーパー",
             "定規",
             "防炎シート",
-            "水タンク"
+            "水タンク",
+            "寒水粉",
+            "乳剤一式"
           ],
           "dayNote": "歩道舗装　　ゴムマット、水タンク500ｌ、水中ポンプ、発電機、ウスベニ２枚、タンパ、コテ、ガス、バーナー、軽油ポリ3本、ガソリン、3ｃｍ定規10本とハンパ定規数本、5ｃｍ定規５本とハンパ定規数本、舗装道具、止めピン、コンクリート釘、セットハンマー"
         },
@@ -5854,17 +5869,17 @@
             {
               "name": "ﾕﾝﾎﾞ0.1",
               "qty": 1,
-              "carrier": "R1"
+              "carrier": "R8"
             },
             {
               "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
               "qty": 1,
-              "carrier": "R1"
+              "carrier": "R8"
             },
             {
               "name": "ｻｲﾄﾞﾛｰﾗｰ",
               "qty": 1,
-              "carrier": "R1"
+              "carrier": "R8"
             },
             {
               "name": "ﾗﾝﾏ",
@@ -5874,13 +5889,23 @@
             {
               "name": "AF45",
               "qty": 1,
-              "carrier": "R8"
+              "carrier": "R1"
             },
             {
               "name": "ショベル0.5",
               "qty": 1,
-              "carrier": "レンジャー"
+              "carrier": "R1"
             }
+          ],
+          "gatherTime": "7:00",
+          "supplies": [
+            "根庫",
+            "清掃用具一式",
+            "台車",
+            "養生一式",
+            "定規",
+            "ハンドスイーパー",
+            "防炎シート"
           ]
         }
       },
@@ -20732,8 +20757,8 @@
           {
             "name": "渋川",
             "role": "ｽｺｯﾌﾟﾏﾝ",
-            "vehicle": "2tダンプ",
-            "isDriver": true,
+            "vehicle": "R1",
+            "isDriver": false,
             "memo": "",
             "absent": "",
             "isLeader": false
@@ -21049,7 +21074,7 @@
             {
               "name": "ﾌﾟﾚｰﾄ",
               "qty": 2,
-              "carrier": "2tダンプ"
+              "carrier": "Wキャブ"
             },
             {
               "name": "ﾕﾝﾎﾞ0.1",
@@ -25073,6 +25098,6 @@
   "fiveBase": "2026-12-09",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/9 13:33:19",
-  "_savedAt": "2026/12/9 13:33:19"
+  "lastSaved": "2026/12/9 15:09:22",
+  "_savedAt": "2026/12/9 15:09:22"
 }

@@ -1767,14 +1767,6 @@
             "absent": ""
           },
           {
-            "name": "大竹",
-            "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "R1",
-            "isDriver": false,
-            "memo": "",
-            "absent": ""
-          },
-          {
             "name": "佐藤",
             "role": "ｽｺｯﾌﾟﾏﾝ",
             "vehicle": "Wキャブ",
@@ -1794,6 +1786,14 @@
             "name": "アマダ",
             "role": "ｽｺｯﾌﾟﾏﾝ",
             "vehicle": "Wキャブ",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "菅沼",
+            "role": "",
+            "vehicle": "",
             "isDriver": false,
             "memo": "",
             "absent": ""
@@ -21674,7 +21674,7 @@
         "2026-12-11": [
           {
             "name": "小松﨑",
-            "role": "ﾛｰﾗｰﾏﾝ",
+            "role": "ﾚｰｷﾏﾝ",
             "vehicle": "R1",
             "isDriver": true,
             "memo": "出し　",
@@ -21719,7 +21719,7 @@
           },
           {
             "name": "樋口",
-            "role": "ﾚｰｷﾏﾝ",
+            "role": "ﾛｰﾗｰﾏﾝ",
             "vehicle": "規制車",
             "isDriver": true,
             "memo": "",
@@ -21736,7 +21736,7 @@
           },
           {
             "name": "ティ",
-            "role": "ｽｺｯﾌﾟﾏﾝ",
+            "role": "ﾌﾟﾚｰﾄ",
             "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
@@ -26126,6 +26126,6 @@
   "fiveBase": "2026-12-11",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/11 7:29:03",
-  "_savedAt": "2026/12/11 7:29:03"
+  "lastSaved": "2026/12/11 7:43:28",
+  "_savedAt": "2026/12/11 7:43:28"
 }

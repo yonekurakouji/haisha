@@ -401,6 +401,35 @@
             "absent": "",
             "isLeader": false
           }
+        ],
+        "2026-12-14": [
+          {
+            "name": "駒田",
+            "role": "ﾚｰｷﾏﾝ",
+            "vehicle": "3ｔダンプユナ",
+            "isDriver": true,
+            "memo": "",
+            "absent": "",
+            "isLeader": true
+          },
+          {
+            "name": "菅沼",
+            "role": "ﾌﾟﾚｰﾄ",
+            "vehicle": "2tダンプ",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "関",
+            "role": "ﾛｰﾗｰﾏﾝ",
+            "vehicle": "2tダンプ",
+            "isDriver": true,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          }
         ]
       },
       "dayData": {
@@ -450,6 +479,52 @@
             "砂"
           ],
           "dayNote": "パートナー、大バール、吊り具、水平器、水糸、長めの鉄ピン、レベル、ブルーシート（生コン用）、砂１トンパック、セメント8袋、定規８本とハンパ定規数本、ウスベニ、リールホース、大貫、杭、コンクリート釘、"
+        },
+        "2026-12-14": {
+          "works": [
+            "舗装工",
+            "構造物設置"
+          ],
+          "machines": [
+            {
+              "name": "ﾕﾝﾎﾞ0.1",
+              "qty": 1,
+              "carrier": "3ｔダンプユナ"
+            },
+            {
+              "name": "ｻｲﾄﾞﾛｰﾗｰ",
+              "qty": 1,
+              "carrier": "2tダンプ"
+            },
+            {
+              "name": "ﾌﾟﾚｰﾄ",
+              "qty": 1,
+              "carrier": "2tダンプ"
+            },
+            {
+              "name": "ﾗﾝﾏ",
+              "qty": 1,
+              "carrier": "3ｔダンプユナ"
+            },
+            {
+              "name": "パートナー",
+              "qty": 1,
+              "carrier": "3ｔダンプユナ"
+            }
+          ],
+          "supplies": [
+            "根庫",
+            "清掃用具一式",
+            "台車",
+            "養生一式",
+            "ハンドスイーパー",
+            "防炎シート",
+            "砂",
+            "シールコート一式",
+            "乳剤一式",
+            "水タンク"
+          ],
+          "dayNote": "目地ゴテ、水平器、プラハン、舗装道具、根庫、セメント、砂、水ポリ６本"
         }
       },
       "shift": "昼",
@@ -500,7 +575,80 @@
             "isLeader": false
           }
         ],
-        "2026-12-14": []
+        "2026-12-14": [
+          {
+            "name": "阿部",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "小松﨑",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "近藤",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "中川",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "大竹",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "佐藤",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "アグン",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "アリヤ",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "アマダ",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          }
+        ]
       },
       "dayData": {
         "2026-12-11": {
@@ -5379,7 +5527,7 @@
         "2026-12-11": [
           {
             "name": "阿部",
-            "role": "ﾛｰﾗｰﾏﾝ",
+            "role": "AFOP",
             "vehicle": "",
             "isDriver": false,
             "memo": "",
@@ -5452,22 +5600,13 @@
         ],
         "2026-12-12": [
           {
-            "name": "阿部",
-            "role": "ﾛｰﾗｰﾏﾝ",
-            "vehicle": "3tスライド",
-            "isDriver": false,
-            "memo": "",
-            "absent": "",
-            "isLeader": true
-          },
-          {
             "name": "小松﨑",
             "role": "ﾚｰｷﾏﾝ",
             "vehicle": "R1",
             "isDriver": true,
             "memo": "",
             "absent": "",
-            "isLeader": false
+            "isLeader": true
           },
           {
             "name": "近藤",
@@ -5529,7 +5668,8 @@
             "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "中川",
@@ -5537,7 +5677,8 @@
             "vehicle": "3tスライド",
             "isDriver": true,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           }
         ]
       },
@@ -25326,6 +25467,6 @@
   "fiveBase": "2026-12-10",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/10 8:29:12",
-  "_savedAt": "2026/12/10 8:29:12"
+  "lastSaved": "2026/12/10 10:38:26",
+  "_savedAt": "2026/12/10 10:38:26"
 }

@@ -1706,15 +1706,6 @@
             "isLeader": false
           },
           {
-            "name": "大竹",
-            "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "3ｔダンプユナ",
-            "isDriver": false,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
             "name": "菅沼",
             "role": "ﾌﾟﾚｰﾄ",
             "vehicle": "Wキャブ",
@@ -1740,6 +1731,14 @@
             "memo": "",
             "absent": "",
             "isLeader": false
+          },
+          {
+            "name": "中川",
+            "role": "ﾌﾟﾚｰﾄ",
+            "vehicle": "3tスライド",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
           }
         ],
         "2026-12-12": [
@@ -26127,6 +26126,6 @@
   "fiveBase": "2026-12-11",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/10 17:46:25",
-  "_savedAt": "2026/12/10 17:46:25"
+  "lastSaved": "2026/12/11 7:29:03",
+  "_savedAt": "2026/12/11 7:29:03"
 }

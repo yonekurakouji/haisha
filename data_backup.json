@@ -561,7 +561,7 @@
             "role": "作業員",
             "vehicle": "4tダンプ",
             "isDriver": true,
-            "memo": "",
+            "memo": "常盤さんの矢印版２枚とカラーコーン10本持っていく",
             "absent": "",
             "isLeader": true
           },
@@ -578,41 +578,33 @@
         "2026-12-14": [
           {
             "name": "阿部",
-            "role": "",
-            "vehicle": "",
-            "isDriver": false,
-            "memo": "",
+            "role": "AFOP",
+            "vehicle": "3tスライド",
+            "isDriver": true,
+            "memo": "砂、水タンク300ℓ、水中ポンプ、乳剤ドラム、ウスベニ２枚、植樹型枠4ｃｍ",
             "absent": ""
           },
           {
             "name": "小松﨑",
-            "role": "",
-            "vehicle": "",
-            "isDriver": false,
+            "role": "ﾚｰｷﾏﾝ",
+            "vehicle": "R1",
+            "isDriver": true,
             "memo": "",
             "absent": ""
           },
           {
             "name": "近藤",
             "role": "",
-            "vehicle": "",
-            "isDriver": false,
+            "vehicle": "Wキャブ",
+            "isDriver": true,
             "memo": "",
             "absent": ""
           },
           {
             "name": "中川",
             "role": "",
-            "vehicle": "",
-            "isDriver": false,
-            "memo": "",
-            "absent": ""
-          },
-          {
-            "name": "大竹",
-            "role": "",
-            "vehicle": "",
-            "isDriver": false,
+            "vehicle": "4tダンプ",
+            "isDriver": true,
             "memo": "",
             "absent": ""
           },
@@ -655,11 +647,12 @@
           "works": [
             "準備工"
           ],
-          "dayNote": "西尾から枝切機　　　帰り仙台名鈑（保安材）　　スコップ、ほうき",
+          "dayNote": "西尾から枝切機　スコップ、ほうき、手ノコ、夕方仙台銘板へ看板類の引き取り（車線減少2、片交2、停止2、通行止め5、オモリ10、矢印版10、コーン100、バー8）後西尾へ枝切機返却",
           "supplies": [
             "清掃用具一式",
             "根庫"
-          ]
+          ],
+          "gatherTime": "7:00"
         },
         "2026-12-14": {
           "works": [
@@ -682,11 +675,6 @@
               "carrier": "R1"
             },
             {
-              "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
-              "qty": 1,
-              "carrier": "R1"
-            },
-            {
               "name": "ｻｲﾄﾞﾛｰﾗｰ",
               "qty": 1,
               "carrier": "R1"
@@ -704,10 +692,20 @@
             {
               "name": "発電機",
               "qty": 1,
+              "carrier": "3ｔダンプユナ"
+            },
+            {
+              "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "パートナー",
+              "qty": 1,
               "carrier": "Wキャブ"
             }
           ],
-          "dayNote": "歩道舗装、　　　　砂、水タンク300ℓ、水中ポンプ、乳剤ドラム、ウスベニ２枚、植樹型枠4ｃｍ",
+          "dayNote": "歩道舗装、　　　　砂、水タンク300ℓ、水中ポンプ、乳剤ドラム、ウスベニ２枚、植樹型枠4ｃｍ６本とハンパ定規数本、混合燃料　　朝一西尾へ規制車１台",
           "supplies": [
             "根庫",
             "清掃用具一式",
@@ -5527,9 +5525,9 @@
         "2026-12-11": [
           {
             "name": "阿部",
-            "role": "AFOP",
-            "vehicle": "",
-            "isDriver": false,
+            "role": "ﾛｰﾗｰﾏﾝ",
+            "vehicle": "ハイエース",
+            "isDriver": true,
             "memo": "",
             "absent": "",
             "isLeader": false
@@ -5537,16 +5535,16 @@
           {
             "name": "駒田",
             "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "",
-            "isDriver": false,
-            "memo": "",
+            "vehicle": "R8",
+            "isDriver": true,
+            "memo": "ユナイトからプレート２台、2.5CR、0.5ショベル朝一積み込み",
             "absent": "",
             "isLeader": true
           },
           {
             "name": "菅沼",
-            "role": "",
-            "vehicle": "",
+            "role": "ﾌﾟﾚｰﾄ",
+            "vehicle": "2tダンプ",
             "isDriver": false,
             "memo": "",
             "absent": "",
@@ -5554,8 +5552,8 @@
           },
           {
             "name": "アグン",
-            "role": "",
-            "vehicle": "",
+            "role": "ﾌﾟﾚｰﾄ",
+            "vehicle": "ハイエース",
             "isDriver": false,
             "memo": "",
             "absent": "",
@@ -5563,9 +5561,33 @@
           },
           {
             "name": "関",
-            "role": "",
-            "vehicle": "",
+            "role": "ｽｺｯﾌﾟﾏﾝ",
+            "vehicle": "2tダンプ",
+            "isDriver": true,
+            "memo": "3ｃｍ定規10本とハンパ定規数本、5ｃｍ定規５本とハンパ定規数本",
+            "absent": ""
+          },
+          {
+            "name": "ティ",
+            "role": "ｽｺｯﾌﾟﾏﾝ",
+            "vehicle": "ハイエース",
             "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "佐藤（壱）",
+            "role": "ﾚｰｷﾏﾝ",
+            "vehicle": "3ｔダンプユナ",
+            "isDriver": true,
+            "memo": "ゴムマット、水タンク500ｌ、水中ポンプ、発電機、ウスベニ２枚、タンパ、コテ、ガス、バーナー、軽油ポリ3本、ガソリン、舗装道具、止めピン、コンクリート釘、セットハンマー",
+            "absent": ""
+          },
+          {
+            "name": "櫻井",
+            "role": "AFOP",
+            "vehicle": "R9",
+            "isDriver": true,
             "memo": "",
             "absent": ""
           }
@@ -6115,7 +6137,7 @@
             {
               "name": "ﾌﾟﾚｰﾄ",
               "qty": 2,
-              "carrier": "Wキャブ"
+              "carrier": "R8"
             },
             {
               "name": "ﾕﾝﾎﾞ0.1",
@@ -20400,7 +20422,8 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ],
       "assigns": {
         "2026-07-14": [
@@ -21069,51 +21092,66 @@
         "2026-12-11": [
           {
             "name": "小松﨑",
-            "role": "",
-            "vehicle": "",
-            "isDriver": false,
+            "role": "ﾛｰﾗｰﾏﾝ",
+            "vehicle": "R1",
+            "isDriver": true,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": true
           },
           {
             "name": "近藤",
-            "role": "",
-            "vehicle": "",
-            "isDriver": false,
+            "role": "ﾌﾟﾚｰﾄ",
+            "vehicle": "P5",
+            "isDriver": true,
             "memo": "",
-            "absent": ""
-          },
-          {
-            "name": "大竹",
-            "role": "",
-            "vehicle": "",
-            "isDriver": false,
-            "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "アリヤ",
-            "role": "",
-            "vehicle": "",
+            "role": "ﾌﾟﾚｰﾄ",
+            "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "アマダ",
-            "role": "",
-            "vehicle": "",
+            "role": "ｽｺｯﾌﾟﾏﾝ",
+            "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "米倉",
             "role": "AFOP",
-            "vehicle": "",
+            "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "樋口",
+            "role": "ﾚｰｷﾏﾝ",
+            "vehicle": "規制車",
+            "isDriver": true,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "ハオ",
+            "role": "ﾚｰｷﾏﾝ",
+            "vehicle": "Wキャブ",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
           }
         ]
       },
@@ -21484,6 +21522,20 @@
           ],
           "gatherTime": "7:30",
           "dayNote": "終了後リース機械返却"
+        },
+        "2026-12-14": {
+          "works": [
+            "雑工"
+          ],
+          "dayNote": "ライン、コア、シールコート、　　コテ、バーナー、ガス",
+          "supplies": [
+            "根庫",
+            "清掃用具一式",
+            "台車",
+            "砂",
+            "シールコート一式"
+          ],
+          "gatherTime": "7:30"
         }
       },
       "shift": "昼",
@@ -25467,6 +25519,6 @@
   "fiveBase": "2026-12-10",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/10 10:38:26",
-  "_savedAt": "2026/12/10 10:38:26"
+  "lastSaved": "2026/12/10 12:11:22",
+  "_savedAt": "2026/12/10 12:11:22"
 }

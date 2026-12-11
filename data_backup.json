@@ -592,25 +592,16 @@
           {
             "name": "駒田",
             "role": "重機OP",
-            "vehicle": "3tスライド",
+            "vehicle": "2tダンプ",
             "isDriver": true,
             "memo": "",
             "absent": "",
             "isLeader": true
           },
           {
-            "name": "菅沼",
-            "role": "作業員",
-            "vehicle": "3tスライド",
-            "isDriver": false,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
             "name": "アマダ",
             "role": "作業員",
-            "vehicle": "2tダンプ",
+            "vehicle": "3tスライド",
             "isDriver": false,
             "memo": "",
             "absent": "",
@@ -620,10 +611,18 @@
             "name": "関",
             "role": "運搬員",
             "vehicle": "2tダンプ",
-            "isDriver": true,
+            "isDriver": false,
             "memo": "材料（Ⅼ型側溝）",
             "absent": "",
             "isLeader": false
+          },
+          {
+            "name": "近藤",
+            "role": "作業員",
+            "vehicle": "3tスライド",
+            "isDriver": true,
+            "memo": "匠翔工業の置き場からⅬ型側溝8本積み込んでから現場へ",
+            "absent": ""
           }
         ],
         "2026-12-14": [
@@ -1902,7 +1901,7 @@
             "寒水粉"
           ],
           "dayNote": "カラーコーン２０本、デリネーター１０個、バルーン３台、ひまわり２基、片交看板、停止位置２枚ずつ、ハンパ定規数本、トラチョッキ,5cmのハンパ定規数本、水タンク500ｌ、水中ポンプ、ウスベニ２枚、看板用オモリ",
-          "gatherTime": "19:00"
+          "gatherTime": "19:45"
         },
         "2026-12-12": {
           "works": [
@@ -1953,7 +1952,7 @@
             "シールコート一式",
             "看板"
           ],
-          "gatherTime": "19:00",
+          "gatherTime": "19:45",
           "dayNote": "5ｃｍ定規４本、ハンパ定規数本、カラーコーン２０本、デリネーター１０個、ひまわり２基、バルーン３台、片交看板、停止位置２枚ずつ、トラチョッキ,5cmのハンパ定規数本、水タンク500ｌ、水中ポンプ、ウスベニ２枚、"
         }
       },
@@ -6208,26 +6207,17 @@
         "2026-12-12": [
           {
             "name": "小松﨑",
-            "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "R8",
+            "role": "ﾛｰﾗｰﾏﾝ",
+            "vehicle": "3ｔダンプユナ",
             "isDriver": true,
-            "memo": "引き上げ",
+            "memo": "定規14本",
             "absent": "",
             "isLeader": true
           },
           {
-            "name": "近藤",
-            "role": "ﾛｰﾗｰﾏﾝ",
-            "vehicle": "R1",
-            "isDriver": true,
-            "memo": "引き上げ",
-            "absent": "",
-            "isLeader": false
-          },
-          {
             "name": "佐藤",
             "role": "ｽｺｯﾌﾟﾏﾝ",
-            "vehicle": "R8",
+            "vehicle": "3ｔダンプユナ",
             "isDriver": false,
             "memo": "",
             "absent": "",
@@ -6244,7 +6234,7 @@
           },
           {
             "name": "アリヤ",
-            "role": "ﾌﾟﾚｰﾄ",
+            "role": "ﾚｰｷﾏﾝ",
             "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
@@ -6272,7 +6262,7 @@
           {
             "name": "樋口",
             "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "3ｔダンプユナ",
+            "vehicle": "R1",
             "isDriver": true,
             "memo": "",
             "absent": ""
@@ -6280,7 +6270,15 @@
           {
             "name": "ハオ",
             "role": "作業員",
-            "vehicle": "3ｔダンプユナ",
+            "vehicle": "Wキャブ",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "菅沼",
+            "role": "ﾌﾟﾚｰﾄ",
+            "vehicle": "R1",
             "isDriver": false,
             "memo": "",
             "absent": ""
@@ -6672,17 +6670,17 @@
             {
               "name": "ﾕﾝﾎﾞ0.1",
               "qty": 1,
-              "carrier": "R8"
+              "carrier": ""
             },
             {
               "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
               "qty": 1,
-              "carrier": "R8"
+              "carrier": ""
             },
             {
               "name": "ｻｲﾄﾞﾛｰﾗｰ",
               "qty": 1,
-              "carrier": "R8"
+              "carrier": ""
             },
             {
               "name": "ﾗﾝﾏ",
@@ -6697,10 +6695,10 @@
             {
               "name": "ショベル0.5",
               "qty": 1,
-              "carrier": "R1"
+              "carrier": ""
             }
           ],
-          "gatherTime": "7:00",
+          "gatherTime": "7:30",
           "supplies": [
             "根庫",
             "清掃用具一式",
@@ -6713,7 +6711,7 @@
             "水タンク",
             "寒水粉"
           ],
-          "dayNote": "定規14本、ゴムマット、水タンク500ｌ、水中ポンプ、発電機、ウスベニ２枚、止めピン、コンクリート釘、セットハンマー"
+          "dayNote": "定規14本、ゴムマット、ウスベニ２枚、止めピン、リールホース"
         },
         "2026-12-11": {
           "works": [
@@ -26126,6 +26124,6 @@
   "fiveBase": "2026-12-11",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/11 16:15:55",
-  "_savedAt": "2026/12/11 16:15:55"
+  "lastSaved": "2026/12/11 18:59:28",
+  "_savedAt": "2026/12/11 18:59:28"
 }

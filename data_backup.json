@@ -1745,13 +1745,13 @@
             "name": "駒田",
             "role": "ﾚｰｷﾏﾝ",
             "vehicle": "R1",
-            "isDriver": true,
+            "isDriver": false,
             "memo": "",
             "absent": ""
           },
           {
             "name": "小松﨑",
-            "role": "AFOP",
+            "role": "ﾚｰｷﾏﾝ",
             "vehicle": "3ｔダンプユナ",
             "isDriver": true,
             "memo": "乳剤ドラム、5ｃｍ定規４本ハンパ定規数本、カラーコーン２０本、デリネーター１０個、ひまわり２基、バルーン３台、片交看板、停止位置２枚ずつ、トラチョッキ,5cmのハンパ定規数本、水タンク500ｌ、水中ポンプ、ウスベニ２枚",
@@ -1775,7 +1775,7 @@
           },
           {
             "name": "アリヤ",
-            "role": "ﾚｰｷﾏﾝ",
+            "role": "ﾌﾟﾚｰﾄ",
             "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
@@ -1790,10 +1790,10 @@
             "absent": ""
           },
           {
-            "name": "菅沼",
-            "role": "ﾌﾟﾚｰﾄ",
+            "name": "樋口",
+            "role": "AFOP",
             "vehicle": "R1",
-            "isDriver": false,
+            "isDriver": true,
             "memo": "",
             "absent": ""
           }
@@ -26126,9 +26126,9 @@
   "actuals": {},
   "excl": [],
   "weekBase": "2026-11-09",
-  "fiveBase": "2026-12-11",
+  "fiveBase": "2026-12-12",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/12 0:37:07",
-  "_savedAt": "2026/12/12 0:37:07"
+  "lastSaved": "2026/12/12 16:30:21",
+  "_savedAt": "2026/12/12 16:30:21"
 }

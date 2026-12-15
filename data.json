@@ -1129,36 +1129,36 @@
           {
             "name": "駒田",
             "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "3ｔダンプユナ",
+            "vehicle": "Wキャブ",
             "isDriver": true,
-            "memo": "砂、水タンク500ℓ、水中ポンプ、乳剤ドラム、ウスベニ２枚",
+            "memo": "",
             "absent": "",
             "isLeader": true
           },
           {
             "name": "小松﨑",
             "role": "作業員",
-            "vehicle": "規制車",
+            "vehicle": "3tスライド",
             "isDriver": true,
-            "memo": "朝一西尾へ規制車取りに行く",
+            "memo": "",
             "absent": "",
             "isLeader": false
           },
           {
             "name": "近藤",
             "role": "ﾛｰﾗｰﾏﾝ",
-            "vehicle": "Wキャブ",
+            "vehicle": "3ｔダンプユナ",
             "isDriver": true,
-            "memo": "",
+            "memo": "砂、水タンク500ℓ、水中ポンプ、乳剤ドラム、ウスベニ２枚",
             "absent": "",
             "isLeader": false
           },
           {
             "name": "中川",
             "role": "作業員",
-            "vehicle": "4tダンプ",
+            "vehicle": "規制車",
             "isDriver": true,
-            "memo": "",
+            "memo": "朝西尾に規制車取りに行く",
             "absent": "",
             "isLeader": false
           },
@@ -1174,7 +1174,7 @@
           {
             "name": "菅沼",
             "role": "ﾌﾟﾚｰﾄ",
-            "vehicle": "4tダンプ",
+            "vehicle": "3tスライド",
             "isDriver": false,
             "memo": "",
             "absent": "",
@@ -1640,8 +1640,8 @@
             },
             {
               "name": "ﾕﾝﾎﾞ0.1",
-              "qty": 1,
-              "carrier": ""
+              "qty": 2,
+              "carrier": "3tスライド"
             },
             {
               "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
@@ -26482,9 +26482,9 @@
   "actuals": {},
   "excl": [],
   "weekBase": "2026-11-09",
-  "fiveBase": "2026-12-21",
+  "fiveBase": "2026-12-15",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/15 10:23:36",
-  "_savedAt": "2026/12/15 10:23:36"
+  "lastSaved": "2026/12/15 17:45:12",
+  "_savedAt": "2026/12/15 17:45:12"
 }

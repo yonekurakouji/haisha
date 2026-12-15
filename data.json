@@ -210,67 +210,75 @@
         "2026-12-19": [
           {
             "name": "阿部",
-            "role": "",
-            "vehicle": "",
-            "isDriver": false,
-            "memo": "",
-            "absent": ""
+            "role": "AFOP",
+            "vehicle": "3ｔダンプユナ",
+            "isDriver": true,
+            "memo": "砂土嚢6袋、水タンク500ℓ、水中ポンプ、乳剤ドラム、",
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "駒田",
-            "role": "",
-            "vehicle": "",
-            "isDriver": false,
+            "role": "ﾚｰｷﾏﾝ",
+            "vehicle": "R1",
+            "isDriver": true,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": true
           },
           {
             "name": "小松﨑",
-            "role": "",
-            "vehicle": "",
-            "isDriver": false,
+            "role": "ﾛｰﾗｰﾏﾝ",
+            "vehicle": "R8",
+            "isDriver": true,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "近藤",
             "role": "",
-            "vehicle": "",
-            "isDriver": false,
-            "memo": "",
-            "absent": ""
+            "vehicle": "4tダンプ",
+            "isDriver": true,
+            "memo": "舗装道具、定規15本",
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "菅沼",
             "role": "",
-            "vehicle": "",
+            "vehicle": "4tダンプ",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "アグン",
             "role": "",
-            "vehicle": "",
+            "vehicle": "3ｔダンプユナ",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "アリヤ",
-            "role": "",
-            "vehicle": "",
+            "role": "ﾚｰｷﾏﾝ",
+            "vehicle": "R8",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "アマダ",
             "role": "",
-            "vehicle": "",
+            "vehicle": "R1",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           }
         ]
       },
@@ -284,7 +292,7 @@
             {
               "name": "ﾌﾟﾚｰﾄ",
               "qty": 2,
-              "carrier": "Wキャブ"
+              "carrier": "4tダンプ"
             },
             {
               "name": "ﾕﾝﾎﾞ0.1",
@@ -292,24 +300,29 @@
               "carrier": "R8"
             },
             {
-              "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
-              "qty": 1,
-              "carrier": "R8"
-            },
-            {
-              "name": "ｻｲﾄﾞﾛｰﾗｰ",
-              "qty": 1,
-              "carrier": "R8"
-            },
-            {
               "name": "ﾗﾝﾏ",
               "qty": 1,
-              "carrier": "Wキャブ"
+              "carrier": "4tダンプ"
             },
             {
               "name": "AF45",
               "qty": 1,
               "carrier": "R1"
+            },
+            {
+              "name": "ｽﾌﾟﾚｲﾔｰ",
+              "qty": 1,
+              "carrier": "3ｔダンプユナ"
+            },
+            {
+              "name": "発電機",
+              "qty": 1,
+              "carrier": "3ｔダンプユナ"
+            },
+            {
+              "name": "コンバインド4.0",
+              "qty": 1,
+              "carrier": "R8"
             }
           ],
           "supplies": [
@@ -325,7 +338,9 @@
             "乳剤一式",
             "寒水粉",
             "糸張りくん"
-          ]
+          ],
+          "gatherTime": "6:15",
+          "dayNote": "砂土嚢6袋、水タンク500ℓ、水中ポンプ、乳剤ドラム、定規15本とハンパ定規数本、定規止めピン、のこぎり"
         }
       },
       "shift": "昼",
@@ -1269,7 +1284,7 @@
           {
             "name": "樋口",
             "role": "ﾛｰﾗｰﾏﾝ",
-            "vehicle": "規制車",
+            "vehicle": "3ｔダンプユナ",
             "isDriver": true,
             "memo": "",
             "absent": ""
@@ -1285,7 +1300,7 @@
           {
             "name": "アマダ",
             "role": "ｽｺｯﾌﾟﾏﾝ",
-            "vehicle": "R1",
+            "vehicle": "3ｔダンプユナ",
             "isDriver": false,
             "memo": "",
             "absent": ""
@@ -1628,7 +1643,7 @@
           "gatherTime": "7:00"
         },
         "2026-12-16": {
-          "dayNote": "砂、水タンク300ℓ、水中ポンプ、乳剤ドラム、ウスベニ２枚、植樹型枠3ｃｍ,パートナー、混合ガソリン",
+          "dayNote": "砂、水タンク300ℓ、水中ポンプ、乳剤ドラム、ウスベニ２枚、植樹型枠3ｃｍ定規5.6本,パートナー、混合ガソリン",
           "works": [
             "打替え舗装"
           ],
@@ -1753,7 +1768,7 @@
             "寒水粉",
             "下駄"
           ],
-          "dayNote": " 砂、水タンク500ℓ、水中ポンプ、乳剤ドラム、ウスベニ２枚、植樹型枠4ｃｍ、パートナー、混合燃料、ほうき３本、テミ、ブロア、きれいなウスベニ２枚",
+          "dayNote": " 砂、水タンク500ℓ、水中ポンプ、乳剤ドラム、ウスベニ２枚、植樹型枠3ｃｍ定規、パートナー、混合燃料、ほうき３本、テミ、ブロア、きれいなウスベニ２枚",
           "gatherTime": "7:00"
         },
         "2026-12-18": {
@@ -26482,9 +26497,9 @@
   "actuals": {},
   "excl": [],
   "weekBase": "2026-11-09",
-  "fiveBase": "2026-11-30",
+  "fiveBase": "2026-12-15",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/15 18:42:09",
-  "_savedAt": "2026/12/15 18:42:09"
+  "lastSaved": "2026/12/15 19:12:18",
+  "_savedAt": "2026/12/15 19:12:18"
 }

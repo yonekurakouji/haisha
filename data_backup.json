@@ -124,7 +124,7 @@
             "role": "",
             "vehicle": "R2",
             "isDriver": true,
-            "memo": "",
+            "memo": "入れ出し",
             "absent": "",
             "isLeader": true
           }
@@ -26576,9 +26576,9 @@
   "actuals": {},
   "excl": [],
   "weekBase": "2026-11-09",
-  "fiveBase": "2026-12-16",
+  "fiveBase": "2026-12-13",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/16 17:54:45",
-  "_savedAt": "2026/12/16 17:54:45"
+  "lastSaved": "2026/12/16 17:59:53",
+  "_savedAt": "2026/12/16 17:59:53"
 }

@@ -1530,7 +1530,7 @@
             "name": "阿部",
             "role": "AFOP",
             "vehicle": "3ｔダンプユナ",
-            "isDriver": true,
+            "isDriver": false,
             "memo": "砂、水タンク300ℓ、水中ポンプ、乳剤ドラム、ウスベニ２枚、植樹型枠3ｃｍ定規",
             "absent": "",
             "isLeader": false
@@ -1542,12 +1542,12 @@
             "isDriver": true,
             "memo": ",パートナー、混合ガソリン",
             "absent": "",
-            "isLeader": true
+            "isLeader": false
           },
           {
             "name": "小松﨑",
             "role": "ﾛｰﾗｰﾏﾝ",
-            "vehicle": "3tスライド",
+            "vehicle": "3ｔダンプユナ",
             "isDriver": true,
             "memo": "0.1BH",
             "absent": "",
@@ -1557,10 +1557,10 @@
             "name": "近藤",
             "role": "重機OP",
             "vehicle": "3tスライド",
-            "isDriver": false,
+            "isDriver": true,
             "memo": "出し",
             "absent": "",
-            "isLeader": false
+            "isLeader": true
           },
           {
             "name": "中川",
@@ -1574,7 +1574,7 @@
           {
             "name": "大竹",
             "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "3ｔダンプユナ",
+            "vehicle": "3tスライド",
             "isDriver": false,
             "memo": "",
             "absent": "",
@@ -26771,6 +26771,6 @@
   "fiveBase": "2026-12-18",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/18 7:04:04",
-  "_savedAt": "2026/12/18 7:04:04"
+  "lastSaved": "2026/12/18 7:04:56",
+  "_savedAt": "2026/12/18 7:04:56"
 }

@@ -1556,8 +1556,8 @@
           {
             "name": "近藤",
             "role": "重機OP",
-            "vehicle": "R8",
-            "isDriver": true,
+            "vehicle": "3tスライド",
+            "isDriver": false,
             "memo": "出し",
             "absent": "",
             "isLeader": false
@@ -2038,7 +2038,7 @@
             {
               "name": "AF30",
               "qty": 1,
-              "carrier": "R8"
+              "carrier": ""
             },
             {
               "name": "パートナー",
@@ -26768,9 +26768,9 @@
   "actuals": {},
   "excl": [],
   "weekBase": "2026-11-09",
-  "fiveBase": "2026-12-17",
+  "fiveBase": "2026-12-18",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/17 17:06:07",
-  "_savedAt": "2026/12/17 17:06:07"
+  "lastSaved": "2026/12/18 7:04:04",
+  "_savedAt": "2026/12/18 7:04:04"
 }

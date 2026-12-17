@@ -1531,7 +1531,7 @@
             "role": "AFOP",
             "vehicle": "3ｔダンプユナ",
             "isDriver": true,
-            "memo": "",
+            "memo": "砂、水タンク300ℓ、水中ポンプ、乳剤ドラム、ウスベニ２枚、植樹型枠3ｃｍ定規",
             "absent": "",
             "isLeader": false
           },
@@ -1540,7 +1540,7 @@
             "role": "ﾚｰｷﾏﾝ",
             "vehicle": "Wキャブ",
             "isDriver": true,
-            "memo": "",
+            "memo": ",パートナー、混合ガソリン",
             "absent": "",
             "isLeader": true
           },
@@ -1549,7 +1549,7 @@
             "role": "ﾛｰﾗｰﾏﾝ",
             "vehicle": "3tスライド",
             "isDriver": true,
-            "memo": "",
+            "memo": "0.1BH",
             "absent": "",
             "isLeader": false
           },
@@ -1558,7 +1558,7 @@
             "role": "重機OP",
             "vehicle": "R8",
             "isDriver": true,
-            "memo": "",
+            "memo": "出し",
             "absent": "",
             "isLeader": false
           },
@@ -2039,6 +2039,11 @@
               "name": "AF30",
               "qty": 1,
               "carrier": "R8"
+            },
+            {
+              "name": "パートナー",
+              "qty": 1,
+              "carrier": "Wキャブ"
             }
           ],
           "supplies": [
@@ -26766,6 +26771,6 @@
   "fiveBase": "2026-12-17",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/17 13:57:59",
-  "_savedAt": "2026/12/17 13:57:59"
+  "lastSaved": "2026/12/17 15:21:09",
+  "_savedAt": "2026/12/17 15:21:09"
 }

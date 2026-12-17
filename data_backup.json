@@ -1639,9 +1639,9 @@
           {
             "name": "近藤",
             "role": "ﾛｰﾗｰﾏﾝ",
-            "vehicle": "P5",
+            "vehicle": "P7",
             "isDriver": true,
-            "memo": "TS（西尾）、AF45→Ｒ2（イバジュウ）→9ｔタイヤ（西尾）の順番で搬入",
+            "memo": "TS,9ｔタイヤ（西尾）→、AF45→Ｒ2（イバジュウ）の順番で搬入　　７時に西尾へ",
             "absent": "",
             "isLeader": false
           },
@@ -1666,9 +1666,9 @@
           {
             "name": "菅沼",
             "role": "ﾌﾟﾚｰﾄ",
-            "vehicle": "P5",
+            "vehicle": "P7",
             "isDriver": false,
-            "memo": "",
+            "memo": "７時に西尾へ",
             "absent": "",
             "isLeader": false
           },
@@ -26771,6 +26771,6 @@
   "fiveBase": "2026-12-17",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/17 15:21:09",
-  "_savedAt": "2026/12/17 15:21:09"
+  "lastSaved": "2026/12/17 16:07:36",
+  "_savedAt": "2026/12/17 16:07:36"
 }

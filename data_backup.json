@@ -503,20 +503,12 @@
           },
           {
             "name": "アグン",
-            "role": "ﾌﾟﾚｰﾄ",
+            "role": "ﾚｰｷﾏﾝ",
             "vehicle": "ハイエース",
             "isDriver": false,
             "memo": "",
             "absent": "",
             "isLeader": false
-          },
-          {
-            "name": "大竹",
-            "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "R1",
-            "isDriver": false,
-            "memo": "",
-            "absent": ""
           },
           {
             "name": "佐藤",
@@ -536,7 +528,7 @@
           },
           {
             "name": "ティ",
-            "role": "",
+            "role": "ｽｺｯﾌﾟﾏﾝ",
             "vehicle": "ハイエース",
             "isDriver": false,
             "memo": "舗装道具一式",
@@ -27101,6 +27093,6 @@
   "fiveBase": "2026-12-18",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/18 20:43:49",
-  "_savedAt": "2026/12/18 20:43:49"
+  "lastSaved": "2026/12/18 23:16:44",
+  "_savedAt": "2026/12/18 23:16:44"
 }

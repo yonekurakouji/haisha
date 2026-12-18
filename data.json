@@ -302,7 +302,7 @@
           {
             "name": "阿部",
             "role": "AFOP",
-            "vehicle": "R8",
+            "vehicle": "R1",
             "isDriver": true,
             "memo": "345",
             "absent": "",
@@ -338,7 +338,7 @@
           {
             "name": "大竹",
             "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "R8",
+            "vehicle": "R1",
             "isDriver": false,
             "memo": "",
             "absent": ""
@@ -427,7 +427,7 @@
             "糸張りくん"
           ],
           "gatherTime": "6:15",
-          "dayNote": "ウスベニ2枚、砂土嚢6袋、水タンク500ℓ、水中ポンプ、乳剤ドラム、スプレイヤー、定規15本とハンパ定規数本、定規止めピン、のこぎり、コンクリート釘,松ヶ丘の細粒の土嚢"
+          "dayNote": "ウスベニ2枚、砂土嚢6袋、水タンク500ℓ、水中ポンプ、乳剤ドラム、スプレイヤー、定規15本とハンパ定規数本、定規止めピン、のこぎり、コンクリート釘,松ヶ丘の細粒の土嚢　　4ｔユナと重機は鈴木さん回送"
         }
       },
       "shift": "昼",
@@ -756,7 +756,7 @@
               "carrier": "2tダンプ"
             }
           ],
-          "gatherTime": "6:30",
+          "gatherTime": "6:45",
           "supplies": [
             "根庫",
             "清掃用具一式",
@@ -1642,18 +1642,18 @@
           {
             "name": "小松﨑",
             "role": "ﾛｰﾗｰﾏﾝ",
-            "vehicle": "3ｔダンプユナ",
+            "vehicle": "R1",
             "isDriver": true,
-            "memo": "0.1BH",
+            "memo": "",
             "absent": "",
             "isLeader": true
           },
           {
             "name": "近藤",
             "role": "ﾛｰﾗｰﾏﾝ",
-            "vehicle": "P5",
+            "vehicle": "R8",
             "isDriver": true,
-            "memo": "TS,9ｔタイヤ→Ｒ2（イバジュウ）の順番で搬入　　７時に西尾へ",
+            "memo": "３４５入232出し",
             "absent": "",
             "isLeader": false
           },
@@ -1678,7 +1678,7 @@
           {
             "name": "菅沼",
             "role": "ﾌﾟﾚｰﾄ",
-            "vehicle": "P5",
+            "vehicle": "R8",
             "isDriver": false,
             "memo": "７時に西尾へ",
             "absent": "",
@@ -1715,8 +1715,8 @@
             "name": "樋口",
             "role": "",
             "vehicle": "3ｔダンプユナ",
-            "isDriver": false,
-            "memo": "",
+            "isDriver": true,
+            "memo": "0.1BH",
             "absent": "",
             "isLeader": false
           }
@@ -2089,7 +2089,7 @@
             {
               "name": "ﾕﾝﾎﾞ0.1",
               "qty": 2,
-              "carrier": ""
+              "carrier": "R1"
             },
             {
               "name": "ﾗﾝﾏ",
@@ -2099,12 +2099,12 @@
             {
               "name": "９tタイヤ",
               "qty": 1,
-              "carrier": "P5"
+              "carrier": "P7"
             },
             {
               "name": "ショベル0.5",
               "qty": 1,
-              "carrier": "P5"
+              "carrier": "P7"
             },
             {
               "name": "電動ハンマー",
@@ -2114,17 +2114,17 @@
             {
               "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
               "qty": 1,
-              "carrier": ""
+              "carrier": "R1"
             },
             {
               "name": "R2",
               "qty": 1,
-              "carrier": "P5"
+              "carrier": "P7"
             },
             {
               "name": "AF45",
               "qty": 1,
-              "carrier": "P5"
+              "carrier": "R8"
             }
           ],
           "gatherTime": "7:00",
@@ -26783,6 +26783,6 @@
   "fiveBase": "2026-12-18",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/18 19:21:06",
-  "_savedAt": "2026/12/18 19:21:06"
+  "lastSaved": "2026/12/18 19:46:43",
+  "_savedAt": "2026/12/18 19:46:43"
 }

@@ -1950,7 +1950,7 @@
             "vehicle": "3ｔダンプユナ",
             "isDriver": false,
             "memo": "",
-            "absent": "",
+            "absent": "講習",
             "isLeader": false
           },
           {
@@ -2425,12 +2425,12 @@
             {
               "name": "ﾕﾝﾎﾞ0.1",
               "qty": 2,
-              "carrier": ""
+              "carrier": "R1"
             },
             {
               "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
               "qty": 1,
-              "carrier": ""
+              "carrier": "R1"
             },
             {
               "name": "ﾗﾝﾏ",
@@ -2440,22 +2440,22 @@
             {
               "name": "AF45",
               "qty": 1,
-              "carrier": ""
+              "carrier": "R1"
             },
             {
               "name": "９tタイヤ",
               "qty": 1,
-              "carrier": ""
+              "carrier": "P5"
             },
             {
               "name": "ショベル0.5",
               "qty": 1,
-              "carrier": ""
+              "carrier": "P5"
             },
             {
               "name": "R2",
               "qty": 1,
-              "carrier": ""
+              "carrier": "P5"
             }
           ]
         },
@@ -27094,6 +27094,6 @@
   "fiveBase": "2026-12-18",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/18 23:18:03",
-  "_savedAt": "2026/12/18 23:18:03"
+  "lastSaved": "2026/12/18 23:21:21",
+  "_savedAt": "2026/12/18 23:21:21"
 }

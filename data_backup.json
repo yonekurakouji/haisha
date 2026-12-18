@@ -304,7 +304,7 @@
             "role": "AFOP",
             "vehicle": "R8",
             "isDriver": true,
-            "memo": "",
+            "memo": "345",
             "absent": "",
             "isLeader": false
           },
@@ -336,15 +336,6 @@
             "isLeader": false
           },
           {
-            "name": "アマダ",
-            "role": "ｽｺｯﾌﾟﾏﾝ",
-            "vehicle": "ハイエース",
-            "isDriver": false,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
             "name": "大竹",
             "role": "ﾚｰｷﾏﾝ",
             "vehicle": "R8",
@@ -365,6 +356,14 @@
             "role": "ﾚｰｷﾏﾝ",
             "vehicle": "ハイエース",
             "isDriver": true,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "ティ",
+            "role": "",
+            "vehicle": "ハイエース",
+            "isDriver": false,
             "memo": "舗装道具一式",
             "absent": ""
           }
@@ -385,7 +384,7 @@
             {
               "name": "ﾕﾝﾎﾞ0.1",
               "qty": 1,
-              "carrier": "R8"
+              "carrier": "P7"
             },
             {
               "name": "ﾗﾝﾏ",
@@ -395,7 +394,7 @@
             {
               "name": "AF45",
               "qty": 1,
-              "carrier": "R1"
+              "carrier": "R8"
             },
             {
               "name": "ｽﾌﾟﾚｲﾔｰ",
@@ -410,7 +409,7 @@
             {
               "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
               "qty": 1,
-              "carrier": "R8"
+              "carrier": "P7"
             }
           ],
           "supplies": [
@@ -428,7 +427,7 @@
             "糸張りくん"
           ],
           "gatherTime": "6:15",
-          "dayNote": "ウスベニ2枚、砂土嚢6袋、水タンク500ℓ、水中ポンプ、乳剤ドラム、スプレイヤー、定規15本とハンパ定規数本、定規止めピン、のこぎり、コンクリート釘"
+          "dayNote": "ウスベニ2枚、砂土嚢6袋、水タンク500ℓ、水中ポンプ、乳剤ドラム、スプレイヤー、定規15本とハンパ定規数本、定規止めピン、のこぎり、コンクリート釘,松ヶ丘の細粒の土嚢"
         }
       },
       "shift": "昼",
@@ -547,7 +546,8 @@
             "vehicle": "2tダンプ",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": true
           },
           {
             "name": "近藤",
@@ -555,7 +555,8 @@
             "vehicle": "3tスライド",
             "isDriver": true,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "アリヤ",
@@ -563,7 +564,8 @@
             "vehicle": "3tスライド",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "関",
@@ -571,7 +573,17 @@
             "vehicle": "2tダンプ",
             "isDriver": true,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "アマダ",
+            "role": "",
+            "vehicle": "3tスライド",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
           }
         ],
         "2026-12-21": [
@@ -1639,9 +1651,9 @@
           {
             "name": "近藤",
             "role": "ﾛｰﾗｰﾏﾝ",
-            "vehicle": "P7",
+            "vehicle": "P5",
             "isDriver": true,
-            "memo": "TS,9ｔタイヤ（西尾）→、AF45→Ｒ2（イバジュウ）の順番で搬入　　７時に西尾へ",
+            "memo": "TS,9ｔタイヤ→Ｒ2（イバジュウ）の順番で搬入　　７時に西尾へ",
             "absent": "",
             "isLeader": false
           },
@@ -1666,7 +1678,7 @@
           {
             "name": "菅沼",
             "role": "ﾌﾟﾚｰﾄ",
-            "vehicle": "P7",
+            "vehicle": "P5",
             "isDriver": false,
             "memo": "７時に西尾へ",
             "absent": "",
@@ -26771,6 +26783,6 @@
   "fiveBase": "2026-12-18",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/18 17:29:59",
-  "_savedAt": "2026/12/18 17:29:59"
+  "lastSaved": "2026/12/18 19:21:06",
+  "_savedAt": "2026/12/18 19:21:06"
 }

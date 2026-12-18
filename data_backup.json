@@ -1,6 +1,30 @@
 {
   "sites": [
     {
+      "id": "1",
+      "days": [
+        "2026-12-26"
+      ],
+      "assigns": {},
+      "dayData": {},
+      "shift": "昼",
+      "place": "松戸市常盤平",
+      "prime": "工藤建設",
+      "contact": "",
+      "contactManual": "",
+      "contactTel": "",
+      "ourContact": "",
+      "leader": "",
+      "works": [],
+      "machines": [],
+      "gatherTime": "",
+      "gatherType": "集合",
+      "note": "",
+      "okiba": "",
+      "kaisou": "",
+      "enShoo": false
+    },
+    {
       "id": "2",
       "days": [],
       "assigns": {},
@@ -83,14 +107,122 @@
     {
       "id": "2",
       "days": [
-        "2026-12-24"
+        "2026-12-23"
       ],
-      "assigns": {},
+      "assigns": {
+        "2026-12-23": [
+          {
+            "name": "阿部",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "駒田",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "小松﨑",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "近藤",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "大竹",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "菅沼",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "アグン",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "アリヤ",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "アマダ",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          }
+        ]
+      },
       "dayData": {
         "2026-12-23": {
           "works": [
             "路盤工",
             "舗装工"
+          ],
+          "gatherTime": "6:30",
+          "machines": [
+            {
+              "name": "ﾌﾟﾚｰﾄ",
+              "qty": 2,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "ﾕﾝﾎﾞ0.1",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "ｻｲﾄﾞﾛｰﾗｰ",
+              "qty": 1,
+              "carrier": "R1"
+            },
+            {
+              "name": "ﾗﾝﾏ",
+              "qty": 1,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "AF60",
+              "qty": 1,
+              "carrier": "P5"
+            }
           ]
         },
         "2026-12-24": {
@@ -1728,8 +1860,8 @@
           {
             "name": "駒田",
             "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "",
-            "isDriver": false,
+            "vehicle": "Wキャブ",
+            "isDriver": true,
             "memo": "",
             "absent": "",
             "isLeader": true
@@ -1737,8 +1869,8 @@
           {
             "name": "小松﨑",
             "role": "ﾛｰﾗｰﾏﾝ",
-            "vehicle": "",
-            "isDriver": false,
+            "vehicle": "R1",
+            "isDriver": true,
             "memo": "",
             "absent": "",
             "isLeader": false
@@ -1746,8 +1878,8 @@
           {
             "name": "近藤",
             "role": "ﾛｰﾗｰﾏﾝ",
-            "vehicle": "",
-            "isDriver": false,
+            "vehicle": "P5",
+            "isDriver": true,
             "memo": "",
             "absent": "",
             "isLeader": false
@@ -1755,16 +1887,16 @@
           {
             "name": "中川",
             "role": "誘導員",
-            "vehicle": "",
-            "isDriver": false,
-            "memo": "",
+            "vehicle": "3ｔダンプユナ",
+            "isDriver": true,
+            "memo": "砂、定規、ウスベニあるだけ、",
             "absent": "",
             "isLeader": false
           },
           {
             "name": "大竹",
             "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "",
+            "vehicle": "R1",
             "isDriver": false,
             "memo": "",
             "absent": "",
@@ -1773,7 +1905,7 @@
           {
             "name": "菅沼",
             "role": "ﾌﾟﾚｰﾄ",
-            "vehicle": "",
+            "vehicle": "3ｔダンプユナ",
             "isDriver": false,
             "memo": "",
             "absent": "",
@@ -1782,7 +1914,7 @@
           {
             "name": "佐藤",
             "role": "ｽｺｯﾌﾟﾏﾝ",
-            "vehicle": "",
+            "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
             "absent": "",
@@ -1800,7 +1932,7 @@
           {
             "name": "アリヤ",
             "role": "ﾌﾟﾚｰﾄ",
-            "vehicle": "",
+            "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
             "absent": "",
@@ -1809,7 +1941,7 @@
           {
             "name": "アマダ",
             "role": "ｽｺｯﾌﾟﾏﾝ",
-            "vehicle": "",
+            "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
             "absent": "",
@@ -6232,8 +6364,7 @@
         "2026-12-05",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-12",
-        "2026-12-23"
+        "2026-12-12"
       ],
       "assigns": {
         "2026-11-06": [
@@ -26921,6 +27052,6 @@
   "fiveBase": "2026-12-18",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/18 19:54:36",
-  "_savedAt": "2026/12/18 19:54:36"
+  "lastSaved": "2026/12/18 20:18:26",
+  "_savedAt": "2026/12/18 20:18:26"
 }

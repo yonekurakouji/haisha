@@ -258,11 +258,6 @@
               "carrier": "R1"
             },
             {
-              "name": "ｻｲﾄﾞﾛｰﾗｰ",
-              "qty": 1,
-              "carrier": "R1"
-            },
-            {
               "name": "ﾗﾝﾏ",
               "qty": 1,
               "carrier": "Wキャブ"
@@ -272,6 +267,21 @@
               "qty": 1,
               "carrier": "P5"
             }
+          ],
+          "supplies": [
+            "根庫",
+            "清掃用具一式",
+            "台車",
+            "養生一式",
+            "防炎シート",
+            "ハンドスイーパー",
+            "定規",
+            "砂",
+            "シールコート一式",
+            "乳剤一式",
+            "寒水粉",
+            "下駄",
+            "糸張りくん"
           ]
         },
         "2026-12-24": {
@@ -755,20 +765,22 @@
         ],
         "2026-12-21": [
           {
-            "name": "駒田",
+            "name": "小松﨑",
             "role": "作業員",
-            "vehicle": "3tスライド",
+            "vehicle": "ハイエース",
             "isDriver": true,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": true
           },
           {
             "name": "アリヤ",
             "role": "作業員",
-            "vehicle": "2tダンプ",
+            "vehicle": "ハイエース",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "関",
@@ -776,7 +788,8 @@
             "vehicle": "2tダンプ",
             "isDriver": true,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           }
         ]
       },
@@ -938,16 +951,6 @@
           ],
           "machines": [
             {
-              "name": "ﾕﾝﾎﾞ0.1",
-              "qty": 1,
-              "carrier": "3tスライド"
-            },
-            {
-              "name": "ｻｲﾄﾞﾛｰﾗｰ",
-              "qty": 1,
-              "carrier": "2tダンプ"
-            },
-            {
               "name": "ﾌﾟﾚｰﾄ",
               "qty": 1,
               "carrier": "2tダンプ"
@@ -959,7 +962,13 @@
             }
           ],
           "gatherTime": "6:30",
-          "dayNote": "舗装道具一式"
+          "dayNote": "舗装道具一式",
+          "supplies": [
+            "シールコート一式",
+            "乳剤一式",
+            "砂",
+            "台車"
+          ]
         }
       },
       "shift": "昼",
@@ -1808,8 +1817,8 @@
             "isLeader": false
           },
           {
-            "name": "小松﨑",
-            "role": "ﾛｰﾗｰﾏﾝ",
+            "name": "駒田",
+            "role": "ﾚｰｷﾏﾝ",
             "vehicle": "R1",
             "isDriver": true,
             "memo": "",
@@ -1848,7 +1857,7 @@
             "role": "ﾌﾟﾚｰﾄ",
             "vehicle": "R8",
             "isDriver": false,
-            "memo": "７時に西尾へ",
+            "memo": "",
             "absent": "",
             "isLeader": false
           },
@@ -1881,7 +1890,7 @@
           },
           {
             "name": "樋口",
-            "role": "",
+            "role": "ﾛｰﾗｰﾏﾝ",
             "vehicle": "3ｔダンプユナ",
             "isDriver": true,
             "memo": "0.1BH",
@@ -2368,12 +2377,12 @@
             {
               "name": "９tタイヤ",
               "qty": 1,
-              "carrier": "P7"
+              "carrier": "P5"
             },
             {
               "name": "ショベル0.5",
               "qty": 1,
-              "carrier": "P7"
+              "carrier": "P5"
             },
             {
               "name": "電動ハンマー",
@@ -2388,7 +2397,7 @@
             {
               "name": "R2",
               "qty": 1,
-              "carrier": "P7"
+              "carrier": "P5"
             },
             {
               "name": "AF45",
@@ -27091,9 +27100,9 @@
   "actuals": {},
   "excl": [],
   "weekBase": "2026-11-09",
-  "fiveBase": "2026-12-18",
+  "fiveBase": "2026-12-19",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/19 16:09:17",
-  "_savedAt": "2026/12/19 16:09:17"
+  "lastSaved": "2026/12/19 18:54:00",
+  "_savedAt": "2026/12/19 18:54:00"
 }

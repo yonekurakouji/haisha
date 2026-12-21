@@ -2,8 +2,31 @@
   "sites": [
     {
       "id": "1",
+      "days": [],
+      "assigns": {},
+      "dayData": {},
+      "shift": "昼",
+      "place": "",
+      "prime": "",
+      "contact": "",
+      "contactManual": "",
+      "contactTel": "",
+      "ourContact": "",
+      "leader": "",
+      "works": [],
+      "machines": [],
+      "gatherTime": "",
+      "gatherType": "集合",
+      "note": "",
+      "okiba": "",
+      "kaisou": "",
+      "enShoo": false
+    },
+    {
+      "id": "1",
       "days": [
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-22"
       ],
       "assigns": {
         "2026-12-18": [
@@ -13,6 +36,17 @@
             "vehicle": "S8",
             "isDriver": true,
             "memo": "460　　　入れ出し",
+            "absent": "",
+            "isLeader": true
+          }
+        ],
+        "2026-12-22": [
+          {
+            "name": "近藤",
+            "role": "",
+            "vehicle": "R1",
+            "isDriver": true,
+            "memo": "245　　　入れ出し",
             "absent": "",
             "isLeader": true
           }
@@ -30,6 +64,13 @@
               "carrier": "S8"
             }
           ]
+        },
+        "2026-12-22": {
+          "works": [
+            "回送"
+          ],
+          "gatherTime": "22:30",
+          "gatherType": "着"
         }
       },
       "shift": "夜",
@@ -152,6 +193,107 @@
             "absent": "",
             "isLeader": false
           }
+        ],
+        "2026-12-25": [
+          {
+            "name": "阿部",
+            "role": "",
+            "vehicle": "2tダンプ",
+            "isDriver": true,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "駒田",
+            "role": "",
+            "vehicle": "3ｔダンプユナ",
+            "isDriver": true,
+            "memo": "",
+            "absent": "",
+            "isLeader": true
+          },
+          {
+            "name": "小松﨑",
+            "role": "",
+            "vehicle": "3tスライド",
+            "isDriver": true,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "近藤",
+            "role": "",
+            "vehicle": "R1",
+            "isDriver": true,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "中川",
+            "role": "",
+            "vehicle": "Wキャブ",
+            "isDriver": true,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "大竹",
+            "role": "",
+            "vehicle": "3tスライド",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "菅沼",
+            "role": "",
+            "vehicle": "3ｔダンプユナ",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "佐藤",
+            "role": "",
+            "vehicle": "R1",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "アグン",
+            "role": "",
+            "vehicle": "Wキャブ",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "アリヤ",
+            "role": "",
+            "vehicle": "Wキャブ",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "アマダ",
+            "role": "",
+            "vehicle": "Wキャブ",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          }
         ]
       },
       "dayData": {
@@ -197,6 +339,33 @@
         "2026-12-25": {
           "works": [
             "舗装工"
+          ],
+          "machines": [
+            {
+              "name": "ﾌﾟﾚｰﾄ",
+              "qty": 2,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "ﾕﾝﾎﾞ0.1",
+              "qty": 1,
+              "carrier": "3ｔダンプユナ"
+            },
+            {
+              "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
+              "qty": 1,
+              "carrier": "3tスライド"
+            },
+            {
+              "name": "ﾗﾝﾏ",
+              "qty": 1,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "AF45",
+              "qty": 1,
+              "carrier": "R1"
+            }
           ]
         }
       },
@@ -2132,7 +2301,7 @@
             "role": "ﾛｰﾗｰﾏﾝ",
             "vehicle": "P5",
             "isDriver": true,
-            "memo": "0.5TS（西尾）→R2（イバジュウ）→9ｔタイヤ（西尾）",
+            "memo": "7時に西尾へ0.5TS（西尾）→R2（イバジュウ）→9ｔタイヤ（西尾）",
             "absent": "",
             "isLeader": false
           },
@@ -2282,7 +2451,7 @@
             "role": "作業員",
             "vehicle": "4tダンプ",
             "isDriver": true,
-            "memo": "",
+            "memo": "水タンク500ℓ（降ろせるように帯をかけておく）、水中ポンプ、発電機",
             "absent": "",
             "isLeader": false
           },
@@ -2300,7 +2469,7 @@
           {
             "name": "中川",
             "role": "作業員",
-            "vehicle": "3ｔダンプユナ",
+            "vehicle": "ハイエース",
             "isDriver": true,
             "memo": "",
             "absent": "",
@@ -2309,7 +2478,7 @@
           {
             "name": "アマダ",
             "role": "作業員",
-            "vehicle": "3ｔダンプユナ",
+            "vehicle": "ハイエース",
             "isDriver": false,
             "memo": "",
             "absent": "",
@@ -2785,7 +2954,17 @@
               "carrier": "P5"
             }
           ],
-          "dayNote": "定規止めピン、1tパック3枚、ウスベニあるだけ、寒水粉、定規20本、ハンパ定規数本、コンクリート釘、砂"
+          "dayNote": "定規止めピン、1tパック3枚、ウスベニあるだけ、寒水粉、定規20本、ハンパ定規数本、コンクリート釘、砂",
+          "supplies": [
+            "根庫",
+            "清掃用具一式",
+            "台車",
+            "養生一式",
+            "防炎シート",
+            "ハンドスイーパー",
+            "定規",
+            "砂"
+          ]
         },
         "2026-12-23": {
           "works": [
@@ -27496,6 +27675,6 @@
   "fiveBase": "2026-12-21",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/21 18:06:16",
-  "_savedAt": "2026/12/21 18:06:16"
+  "lastSaved": "2026/12/21 18:46:18",
+  "_savedAt": "2026/12/21 18:46:18"
 }

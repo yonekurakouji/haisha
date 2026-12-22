@@ -2568,7 +2568,7 @@
           {
             "name": "近藤",
             "role": "ﾛｰﾗｰﾏﾝ",
-            "vehicle": "P5",
+            "vehicle": "3ｔダンプユナ",
             "isDriver": true,
             "memo": "ピストンで出し　R2はイバジュウ戻し0.5TSは西尾戻し　　　終了時間によっては、回送応援お願いしてます　　9ｔタイヤ事務所戻し",
             "absent": "",
@@ -2586,7 +2586,7 @@
           {
             "name": "菅沼",
             "role": "ﾌﾟﾚｰﾄ",
-            "vehicle": "P5",
+            "vehicle": "R8",
             "isDriver": false,
             "memo": "",
             "absent": "",
@@ -2606,15 +2606,6 @@
             "role": "ｽｺｯﾌﾟﾏﾝ",
             "vehicle": "Wキャブ",
             "isDriver": false,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
-            "name": "中川",
-            "role": "作業員",
-            "vehicle": "3ｔダンプユナ",
-            "isDriver": true,
             "memo": "",
             "absent": "",
             "isLeader": false
@@ -27844,9 +27835,9 @@
   "actuals": {},
   "excl": [],
   "weekBase": "2026-11-09",
-  "fiveBase": "2026-12-22",
+  "fiveBase": "2026-12-23",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/22 19:53:17",
-  "_savedAt": "2026/12/22 19:53:17"
+  "lastSaved": "2026/12/23 7:45:15",
+  "_savedAt": "2026/12/23 7:45:15"
 }

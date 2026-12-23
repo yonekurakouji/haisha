@@ -651,7 +651,7 @@
           {
             "name": "駒田",
             "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "R8",
+            "vehicle": "R2",
             "isDriver": true,
             "memo": "",
             "absent": "",
@@ -704,7 +704,7 @@
           },
           {
             "name": "佐藤（壱）",
-            "role": "",
+            "role": "作業員",
             "vehicle": "S8",
             "isDriver": true,
             "memo": "",
@@ -794,12 +794,12 @@
             {
               "name": "ﾕﾝﾎﾞ0.1",
               "qty": 1,
-              "carrier": "R1"
+              "carrier": "R2"
             },
             {
               "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
               "qty": 1,
-              "carrier": "R1"
+              "carrier": "R2"
             },
             {
               "name": "ﾗﾝﾏ",
@@ -809,7 +809,7 @@
             {
               "name": "ｽﾌﾟﾚｲﾔｰ",
               "qty": 1,
-              "carrier": "3tスライド"
+              "carrier": "3ｔダンプユナ"
             },
             {
               "name": "AF60",
@@ -27828,6 +27828,6 @@
   "fiveBase": "2026-12-23",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/23 13:35:17",
-  "_savedAt": "2026/12/23 13:35:17"
+  "lastSaved": "2026/12/23 19:28:30",
+  "_savedAt": "2026/12/23 19:28:30"
 }

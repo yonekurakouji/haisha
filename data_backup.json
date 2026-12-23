@@ -270,8 +270,7 @@
     {
       "id": "3",
       "days": [
-        "2026-12-23",
-        "2026-12-25"
+        "2026-12-23"
       ],
       "assigns": {
         "2026-12-24": [
@@ -643,29 +642,20 @@
           {
             "name": "阿部",
             "role": "ﾛｰﾗｰﾏﾝ",
-            "vehicle": "Wキャブ",
+            "vehicle": "3ｔダンプユナ",
             "isDriver": true,
-            "memo": "",
+            "memo": "乳剤ドラム、スプレイヤー、砂、ウスベニ2枚、定規２本、ハンパ定規多め、止めピン",
             "absent": "",
             "isLeader": false
           },
           {
             "name": "駒田",
             "role": "ﾚｰｷﾏﾝ",
-            "vehicle": "3ｔダンプユナ",
-            "isDriver": true,
-            "memo": "乳剤ドラム、スプレイヤー、砂、ウスベニ2枚、定規２本、ハンパ定規多め、止めピン",
-            "absent": "",
-            "isLeader": true
-          },
-          {
-            "name": "小松﨑",
-            "role": "ﾚｰｷﾏﾝ",
             "vehicle": "R8",
             "isDriver": true,
-            "memo": "0.1BH、2.5CR",
+            "memo": "",
             "absent": "",
-            "isLeader": false
+            "isLeader": true
           },
           {
             "name": "近藤",
@@ -696,7 +686,7 @@
           },
           {
             "name": "アグン",
-            "role": "作業員",
+            "role": "ｽｺｯﾌﾟﾏﾝ",
             "vehicle": "3ｔダンプユナ",
             "isDriver": false,
             "memo": "",
@@ -707,14 +697,14 @@
             "name": "米倉",
             "role": "AFOP",
             "vehicle": "Wキャブ",
-            "isDriver": false,
+            "isDriver": true,
             "memo": "",
             "absent": "",
             "isLeader": false
           },
           {
             "name": "佐藤（壱）",
-            "role": "作業員",
+            "role": "",
             "vehicle": "S8",
             "isDriver": true,
             "memo": "",
@@ -725,6 +715,14 @@
             "name": "アリヤ",
             "role": "ﾌﾟﾚｰﾄ",
             "vehicle": "P5",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "大竹",
+            "role": "ﾚｰｷﾏﾝ",
+            "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
             "absent": ""
@@ -2622,7 +2620,7 @@
         ],
         "2026-12-24": [
           {
-            "name": "中川",
+            "name": "関",
             "role": "作業員",
             "vehicle": "2tダンプ",
             "isDriver": true,
@@ -2638,14 +2636,6 @@
             "memo": "",
             "absent": "",
             "isLeader": false
-          },
-          {
-            "name": "大竹",
-            "role": "作業員",
-            "vehicle": "2tダンプ",
-            "isDriver": false,
-            "memo": "",
-            "absent": ""
           }
         ]
       },
@@ -27838,6 +27828,6 @@
   "fiveBase": "2026-12-23",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/23 7:45:15",
-  "_savedAt": "2026/12/23 7:45:15"
+  "lastSaved": "2026/12/23 13:35:17",
+  "_savedAt": "2026/12/23 13:35:17"
 }

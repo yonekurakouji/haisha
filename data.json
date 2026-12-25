@@ -1061,43 +1061,75 @@
         "2026-12-28": [
           {
             "name": "阿部",
-            "role": "",
+            "role": "作業員",
             "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "駒田",
-            "role": "",
+            "role": "重機OP",
             "vehicle": "3ｔダンプユナ",
             "isDriver": true,
-            "memo": "",
-            "absent": ""
+            "memo": "0.1BH",
+            "absent": "",
+            "isLeader": true
           },
           {
             "name": "小松﨑",
-            "role": "",
+            "role": "重機OP",
             "vehicle": "3tスライド",
             "isDriver": true,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "近藤",
-            "role": "",
+            "role": "ﾛｰﾗｰﾏﾝ",
             "vehicle": "P5",
             "isDriver": true,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
           },
           {
             "name": "関",
-            "role": "",
+            "role": "運搬員",
             "vehicle": "Wキャブ",
             "isDriver": true,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "中川",
+            "role": "運搬員",
+            "vehicle": "2tダンプ",
+            "isDriver": true,
+            "memo": "0.1BH、",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "菅沼",
+            "role": "作業員",
+            "vehicle": "3ｔダンプユナ",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "佐藤",
+            "role": "作業員",
+            "vehicle": "Wキャブ",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
           }
         ]
       },
@@ -1119,15 +1151,45 @@
           "machines": [
             {
               "name": "ﾌﾟﾚｰﾄ",
-              "qty": 1,
+              "qty": 2,
               "carrier": "Wキャブ"
             },
             {
               "name": "ﾕﾝﾎﾞ0.1",
               "qty": 2,
               "carrier": ""
+            },
+            {
+              "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
+              "qty": 1,
+              "carrier": "3tスライド"
+            },
+            {
+              "name": "ﾗﾝﾏ",
+              "qty": 1,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "９tタイヤ",
+              "qty": 1,
+              "carrier": "P5"
+            },
+            {
+              "name": "グレーダー3.1",
+              "qty": 1,
+              "carrier": "P5"
             }
-          ]
+          ],
+          "supplies": [
+            "根庫",
+            "清掃用具一式",
+            "台車",
+            "養生一式",
+            "防炎シート",
+            "定規",
+            "糸張りくん"
+          ],
+          "dayNote": "リールホース、"
         }
       },
       "shift": "昼",
@@ -28076,9 +28138,9 @@
   "actuals": {},
   "excl": [],
   "weekBase": "2026-11-09",
-  "fiveBase": "2026-12-24",
+  "fiveBase": "2026-12-25",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/25 11:41:24",
-  "_savedAt": "2026/12/25 11:41:24"
+  "lastSaved": "2026/12/25 15:36:59",
+  "_savedAt": "2026/12/25 15:36:59"
 }

@@ -1,6 +1,30 @@
 {
   "sites": [
     {
+      "id": "1",
+      "days": [
+        "2027-01-07"
+      ],
+      "assigns": {},
+      "dayData": {},
+      "shift": "昼",
+      "place": "守谷",
+      "prime": "大夢",
+      "contact": "紺野",
+      "contactManual": "",
+      "contactTel": "",
+      "ourContact": "",
+      "leader": "",
+      "works": [],
+      "machines": [],
+      "gatherTime": "",
+      "gatherType": "集合",
+      "note": "",
+      "okiba": "",
+      "kaisou": "",
+      "enShoo": false
+    },
+    {
       "id": "3",
       "days": [
         "2027-01-07"
@@ -714,12 +738,19 @@
           ],
           "gatherTime": "6:00",
           "dayNote": "プレート、ランマ（西尾）　　ハンパ定規数本、グレーチング養生薄鉄板"
+        },
+        "2027-01-05": {
+          "works": [
+            "舗装工",
+            "路盤工"
+          ],
+          "dayNote": "定規5本、ハンパ定規数本、"
         }
       },
       "shift": "昼",
       "place": "市川大和田",
-      "prime": "",
-      "contact": "",
+      "prime": "大夢",
+      "contact": "紺野",
       "contactManual": "",
       "contactTel": "",
       "ourContact": "",
@@ -28320,9 +28351,9 @@
   "actuals": {},
   "excl": [],
   "weekBase": "2026-11-09",
-  "fiveBase": "2027-01-04",
+  "fiveBase": "2026-12-25",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/25 16:06:29",
-  "_savedAt": "2026/12/25 16:06:29"
+  "lastSaved": "2026/12/25 16:48:57",
+  "_savedAt": "2026/12/25 16:48:57"
 }

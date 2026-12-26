@@ -8,45 +8,58 @@
       "assigns": {
         "2027-01-07": [
           {
-            "name": "駒田",
-            "role": "",
-            "vehicle": "",
-            "isDriver": false,
-            "memo": "",
-            "absent": ""
-          },
-          {
-            "name": "近藤",
-            "role": "",
-            "vehicle": "",
-            "isDriver": false,
-            "memo": "",
-            "absent": ""
-          },
-          {
-            "name": "アリヤ",
-            "role": "",
-            "vehicle": "",
-            "isDriver": false,
-            "memo": "",
-            "absent": ""
-          },
-          {
             "name": "関",
             "role": "",
             "vehicle": "",
             "isDriver": false,
             "memo": "",
-            "absent": ""
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "樋口",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "アグン",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "駒田",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": true
+          },
+          {
+            "name": "佐藤",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
           }
         ]
       },
       "dayData": {
         "2027-01-07": {
           "works": [
-            "路盤工",
-            "舗装工"
-          ]
+            "打替え舗装"
+          ],
+          "dayNote": "約151平米　　再生密粒"
         }
       },
       "shift": "昼",
@@ -89,7 +102,7 @@
             "isDriver": false,
             "memo": "",
             "absent": "",
-            "isLeader": true
+            "isLeader": false
           },
           {
             "name": "中川",
@@ -110,24 +123,6 @@
             "isLeader": false
           },
           {
-            "name": "佐藤",
-            "role": "",
-            "vehicle": "",
-            "isDriver": false,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
-            "name": "アグン",
-            "role": "",
-            "vehicle": "",
-            "isDriver": false,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
             "name": "アマダ",
             "role": "",
             "vehicle": "",
@@ -135,6 +130,22 @@
             "memo": "",
             "absent": "",
             "isLeader": false
+          },
+          {
+            "name": "アリヤ",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "近藤",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
           }
         ]
       },
@@ -1027,6 +1038,14 @@
             "memo": "",
             "absent": "",
             "isLeader": false
+          },
+          {
+            "name": "関",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
           }
         ]
       },
@@ -1819,6 +1838,18 @@
             "防炎シート",
             "ハンドスイーパー",
             "定規"
+          ]
+        },
+        "2027-01-08": {
+          "works": [
+            "舗装工"
+          ],
+          "machines": [
+            {
+              "name": "ﾌﾟﾚｰﾄ",
+              "qty": 2,
+              "carrier": "Wキャブ"
+            }
           ]
         }
       },
@@ -28768,9 +28799,9 @@
   "actuals": {},
   "excl": [],
   "weekBase": "2026-11-09",
-  "fiveBase": "2026-12-26",
+  "fiveBase": "2027-01-05",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/26 17:42:01",
-  "_savedAt": "2026/12/26 17:42:01"
+  "lastSaved": "2026/12/26 18:20:04",
+  "_savedAt": "2026/12/26 18:20:04"
 }

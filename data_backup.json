@@ -5,8 +5,50 @@
       "days": [
         "2027-01-07"
       ],
-      "assigns": {},
-      "dayData": {},
+      "assigns": {
+        "2027-01-07": [
+          {
+            "name": "駒田",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "近藤",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "アリヤ",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "関",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          }
+        ]
+      },
+      "dayData": {
+        "2027-01-07": {
+          "works": [
+            "路盤工",
+            "舗装工"
+          ]
+        }
+      },
       "shift": "昼",
       "place": "守谷",
       "prime": "大夢",
@@ -29,8 +71,135 @@
       "days": [
         "2027-01-07"
       ],
-      "assigns": {},
-      "dayData": {},
+      "assigns": {
+        "2027-01-07": [
+          {
+            "name": "阿部",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "小松﨑",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": true
+          },
+          {
+            "name": "中川",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "大竹",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "佐藤",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "アグン",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "アマダ",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          }
+        ]
+      },
+      "dayData": {
+        "2027-01-07": {
+          "gatherTime": "7:30",
+          "works": [
+            "打替え舗装",
+            "コア抜き",
+            "シールコート"
+          ],
+          "supplies": [
+            "根庫",
+            "清掃用具一式",
+            "台車",
+            "養生一式",
+            "防炎シート",
+            "ハンドスイーパー",
+            "砂",
+            "シールコート一式",
+            "乳剤一式",
+            "寒水粉",
+            "糸張りくん",
+            "下駄"
+          ],
+          "dayNote": "100平米オーバーレイ、パッチング　　4TD2台運搬（1台西尾）　スプレイヤー、乳剤ドラム、ベニヤ2枚　　コア削孔機（西尾）規制車（西尾）保安材（常盤に取りに行く）",
+          "machines": [
+            {
+              "name": "ﾌﾟﾚｰﾄ",
+              "qty": 2,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "ﾕﾝﾎﾞ0.1",
+              "qty": 1,
+              "carrier": ""
+            },
+            {
+              "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
+              "qty": 1,
+              "carrier": ""
+            },
+            {
+              "name": "ｻｲﾄﾞﾛｰﾗｰ",
+              "qty": 1,
+              "carrier": ""
+            },
+            {
+              "name": "ﾗﾝﾏ",
+              "qty": 1,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "ｽﾌﾟﾚｲﾔｰ",
+              "qty": 1,
+              "carrier": ""
+            },
+            {
+              "name": "AF45",
+              "qty": 1,
+              "carrier": ""
+            }
+          ]
+        }
+      },
       "shift": "昼",
       "place": "龍ヶ崎市馴馬",
       "prime": "常盤工業",
@@ -53,8 +222,148 @@
       "days": [
         "2027-01-06"
       ],
-      "assigns": {},
-      "dayData": {},
+      "assigns": {
+        "2027-01-06": [
+          {
+            "name": "阿部",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "駒田",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "小松﨑",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "近藤",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "中川",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "大竹",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "佐藤",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "アグン",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "アリヤ",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          },
+          {
+            "name": "アマダ",
+            "role": "",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
+          }
+        ]
+      },
+      "dayData": {
+        "2027-01-06": {
+          "works": [
+            "打替え舗装",
+            "乳剤散布",
+            "コア抜き",
+            "シールコート"
+          ],
+          "gatherTime": "7:00",
+          "machines": [
+            {
+              "name": "ﾌﾟﾚｰﾄ",
+              "qty": 2,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "ﾕﾝﾎﾞ0.1",
+              "qty": 1,
+              "carrier": ""
+            },
+            {
+              "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
+              "qty": 1,
+              "carrier": ""
+            },
+            {
+              "name": "ｻｲﾄﾞﾛｰﾗｰ",
+              "qty": 1,
+              "carrier": ""
+            },
+            {
+              "name": "ﾗﾝﾏ",
+              "qty": 1,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "ｽﾌﾟﾚｲﾔｰ",
+              "qty": 1,
+              "carrier": ""
+            }
+          ],
+          "supplies": [
+            "根庫",
+            "清掃用具一式",
+            "台車",
+            "養生一式",
+            "防炎シート",
+            "ハンドスイーパー",
+            "砂",
+            "シールコート一式",
+            "乳剤一式",
+            "寒水粉",
+            "糸張りくん",
+            "下駄"
+          ],
+          "dayNote": "50平米2層手引き　　4TD2台運搬（1台西尾）スプレイヤー、乳剤ドラム、砂、ベニヤ2枚、コア削孔機（西尾）"
+        }
+      },
       "shift": "昼",
       "place": "取手市配松",
       "prime": "常盤工業",
@@ -627,6 +936,98 @@
             "memo": "",
             "absent": ""
           }
+        ],
+        "2027-01-05": [
+          {
+            "name": "阿部",
+            "role": "AFOP",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "駒田",
+            "role": "ﾚｰｷﾏﾝ",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": true
+          },
+          {
+            "name": "小松﨑",
+            "role": "ﾛｰﾗｰﾏﾝ",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "近藤",
+            "role": "ﾛｰﾗｰﾏﾝ",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "中川",
+            "role": "作業員",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "大竹",
+            "role": "ﾚｰｷﾏﾝ",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "佐藤",
+            "role": "ｽｺｯﾌﾟﾏﾝ",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "アグン",
+            "role": "ﾌﾟﾚｰﾄ",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "アリヤ",
+            "role": "ﾌﾟﾚｰﾄ",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          },
+          {
+            "name": "アマダ",
+            "role": "ｽｺｯﾌﾟﾏﾝ",
+            "vehicle": "",
+            "isDriver": false,
+            "memo": "",
+            "absent": "",
+            "isLeader": false
+          }
         ]
       },
       "dayData": {
@@ -744,7 +1145,30 @@
             "舗装工",
             "路盤工"
           ],
-          "dayNote": "定規5本、ハンパ定規数本、"
+          "dayNote": "定規5本、ハンパ定規数本、",
+          "machines": [
+            {
+              "name": "ﾌﾟﾚｰﾄ",
+              "qty": 2,
+              "carrier": "Wキャブ"
+            },
+            {
+              "name": "ﾕﾝﾎﾞ0.1",
+              "qty": 1,
+              "carrier": ""
+            },
+            {
+              "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
+              "qty": 1,
+              "carrier": ""
+            },
+            {
+              "name": "ﾗﾝﾏ",
+              "qty": 1,
+              "carrier": "Wキャブ"
+            }
+          ],
+          "gatherTime": "5:30"
         }
       },
       "shift": "昼",
@@ -1139,7 +1563,8 @@
       "id": "3",
       "days": [
         "2026-12-28",
-        "2027-01-04"
+        "2027-01-04",
+        "2027-01-08"
       ],
       "assigns": {
         "2026-12-22": [
@@ -1184,7 +1609,7 @@
             "role": "重機OP",
             "vehicle": "3tスライド",
             "isDriver": true,
-            "memo": "",
+            "memo": "0.1BH",
             "absent": "",
             "isLeader": false
           },
@@ -1209,9 +1634,9 @@
           {
             "name": "中川",
             "role": "運搬員",
-            "vehicle": "2tダンプ",
-            "isDriver": true,
-            "memo": "0.1BH、",
+            "vehicle": "3tスライド",
+            "isDriver": false,
+            "memo": "",
             "absent": "",
             "isLeader": false
           },
@@ -1329,7 +1754,7 @@
             {
               "name": "ｺﾝﾊﾞｲﾝﾄﾞ2.5",
               "qty": 1,
-              "carrier": "3tスライド"
+              "carrier": "P5"
             },
             {
               "name": "ﾗﾝﾏ",
@@ -1356,7 +1781,8 @@
             "定規",
             "糸張りくん"
           ],
-          "dayNote": "リールホース、"
+          "dayNote": "リールホース、根庫2台",
+          "gatherTime": "6:45"
         },
         "2027-01-04": {
           "works": [
@@ -28351,9 +28777,9 @@
   "actuals": {},
   "excl": [],
   "weekBase": "2026-11-09",
-  "fiveBase": "2026-12-25",
+  "fiveBase": "2026-12-26",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/25 16:48:57",
-  "_savedAt": "2026/12/25 16:48:57"
+  "lastSaved": "2026/12/26 17:40:32",
+  "_savedAt": "2026/12/26 17:40:32"
 }

@@ -1598,7 +1598,7 @@
           {
             "name": "駒田",
             "role": "重機OP",
-            "vehicle": "3ｔダンプユナ",
+            "vehicle": "Wキャブ",
             "isDriver": true,
             "memo": "0.1BH",
             "absent": "",
@@ -1626,7 +1626,7 @@
             "name": "関",
             "role": "運搬員",
             "vehicle": "Wキャブ",
-            "isDriver": true,
+            "isDriver": false,
             "memo": "",
             "absent": "",
             "isLeader": false
@@ -1634,17 +1634,8 @@
           {
             "name": "中川",
             "role": "運搬員",
-            "vehicle": "3tスライド",
-            "isDriver": false,
-            "memo": "",
-            "absent": "",
-            "isLeader": false
-          },
-          {
-            "name": "菅沼",
-            "role": "作業員",
             "vehicle": "3ｔダンプユナ",
-            "isDriver": false,
+            "isDriver": true,
             "memo": "",
             "absent": "",
             "isLeader": false
@@ -28780,6 +28771,6 @@
   "fiveBase": "2026-12-26",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/26 17:40:32",
-  "_savedAt": "2026/12/26 17:40:32"
+  "lastSaved": "2026/12/26 17:42:01",
+  "_savedAt": "2026/12/26 17:42:01"
 }

@@ -1619,7 +1619,7 @@
             "role": "重機OP",
             "vehicle": "Wキャブ",
             "isDriver": true,
-            "memo": "0.1BH",
+            "memo": "",
             "absent": "",
             "isLeader": true
           },
@@ -1655,18 +1655,25 @@
             "role": "運搬員",
             "vehicle": "3ｔダンプユナ",
             "isDriver": true,
-            "memo": "",
+            "memo": "0.1BH",
             "absent": "",
             "isLeader": false
           },
           {
-            "name": "佐藤",
+            "name": "アグン",
             "role": "作業員",
             "vehicle": "Wキャブ",
             "isDriver": false,
             "memo": "",
-            "absent": "",
-            "isLeader": false
+            "absent": ""
+          },
+          {
+            "name": "アマダ",
+            "role": "作業員",
+            "vehicle": "3ｔダンプユナ",
+            "isDriver": false,
+            "memo": "",
+            "absent": ""
           }
         ],
         "2027-01-04": [
@@ -28799,9 +28806,9 @@
   "actuals": {},
   "excl": [],
   "weekBase": "2026-11-09",
-  "fiveBase": "2027-01-05",
+  "fiveBase": "2026-12-27",
   "rpYM": "2026-06",
   "izYM": "2026-07",
-  "lastSaved": "2026/12/26 18:20:04",
-  "_savedAt": "2026/12/26 18:20:04"
+  "lastSaved": "2026/12/27 7:01:11",
+  "_savedAt": "2026/12/27 7:01:11"
 }
